@@ -2,5 +2,5 @@ PEPP-PT ist eine Organisation, die in der Schweiz als gemeinnützige Organisatio
 
 * Webseite:https://www.pepp-pt.org/
 * Github-Repo: https://github.com/pepp-pt/
-* Concept: https://github.com/pepp-pt/pepp-pt-documentation/blob/master/PEPP-PT-high-level-overview.pdf
+* Konzept: https://github.com/pepp-pt/pepp-pt-documentation/blob/master/PEPP-PT-high-level-overview.pdf
 
