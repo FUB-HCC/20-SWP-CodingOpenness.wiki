@@ -19,6 +19,7 @@ Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umg
 
 # Corona-App-Ansätze erklärt und diskutiert
 
+* [Wie ist eine “Corona-App” zur Identifikation von Hochrisikokontakten aus datenschutzrechtlicher Sicht zu bewerten?](https://freiheitsrechte.org/corona-und-grundrechte/#corona-app)
 * Erklärung des dezentralen Ansatzes in acht Schritten: https://www.republik.ch/2020/04/16/so-funktioniert-eine-corona-tracing-app-die-ihre-privatsphaere-schuetzt
 * Vor allem zu PEPP-PT, meinungsgetrieben https://nadim.computer/posts/2020-04-17-pepppt.html
 * Zentral vs. dezentraler Ansatz https://netzpolitik.org/2020/welche-technologie-bietet-den-besseren-datenschutz/
