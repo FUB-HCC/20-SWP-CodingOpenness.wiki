@@ -10,8 +10,18 @@ Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umg
 * [[TraceTogether (Singapur App)]]
 
 
-## Anforderungen zur Corona-App
+# Anforderungen zur Corona-App
 
 * [10 Prüfsteine zur Beurteilung der App](https://www.ccc.de/de/updates/2020/contact-tracing-requirements) aus technischer und gesellschaftlicher Perspektive vom [Chaos Computer Club (CCC)](https://www.ccc.de/)
 * [Datenschutz-Folgenabschätzung (DSFA) für eine Corona-App](https://www.fiff.de/presse/dsfa-corona) vom [FIfF](https://www.fiff.de/)
 * [Diskussion zum Freiwilligen Tracking (eine Perspektive)](https://netzpolitik.org/2020/warum-freiwilliges-handy-tracking-nicht-funktioniert/)
+
+
+# Corona-App-Ansätze erklärt und diskutiert
+
+* Erklärung des dezentralen Ansatzes in acht Schritten: https://www.republik.ch/2020/04/16/so-funktioniert-eine-corona-tracing-app-die-ihre-privatsphaere-schuetzt
+* Vor allem zu PEPP-PT, meinungsgetrieben https://nadim.computer/posts/2020-04-17-pepppt.html
+* Zentral vs. dezentraler Ansatz https://netzpolitik.org/2020/welche-technologie-bietet-den-besseren-datenschutz/
+* Vergleich unterschiedlicher App, [aber die verlinkten Daten gibt es nicht](https://www.derstandard.at/story/2000116611974/handy-app-gegen-die-infektion-sollen-wir-buerger-mitmachen) 
+
+
