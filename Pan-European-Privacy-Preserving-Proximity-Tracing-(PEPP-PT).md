@@ -4,3 +4,6 @@ PEPP-PT ist eine Organisation, die in der Schweiz als gemeinnützige Organisatio
 * Github-Repo: https://github.com/pepp-pt/
 * Konzept: https://github.com/pepp-pt/pepp-pt-documentation/blob/master/PEPP-PT-high-level-overview.pdf
 
+Weiterführende Informationen:
+* Zeit-Online hat [den Initiator des PEPP-PT-Projektes](https://www.zeit.de/digital/datenschutz/2020-04/corona-app-it-unternehmen-hans-christian-boos/seite-3), den Unternehmer Christian Boos, interviewt. Es werden dabei einige Kritikpunkte benannt. (18.04.2020)
+
