@@ -6,6 +6,13 @@ Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umg
 * [[Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)]]
 * [[Decentralized Privacy-Preserving Proximity Tracing protocol (DP-3T)]]
 * [[Digital Contact Tracing Service (DCTS)]]
+
+Weitere dezentrale Methoden zur Wahrung der Privatsphäre:
+* TCN Coalition: https://tcn-coalition.org/ 
+* PACT (MIT): https://pact.mit.edu/ 
+* PACT (UW): https://covidsafe.cs.washington.edu/
+
+Weitere Aktivitäten:
 * [[Apple/Google Privacy-Preserving Contact Tracing]]
 * [[TraceTogether (Singapur App)]]
 
