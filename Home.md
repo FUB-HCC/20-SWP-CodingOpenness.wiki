@@ -14,7 +14,7 @@ Weitere dezentrale Methoden zur Wahrung der Privatsphäre:
 
 Weitere Aktivitäten:
 * [[Apple/Google Privacy-Preserving Contact Tracing]]
-* [[TraceTogether (Singapur App)]]
+* TraceTogether (Singapur App): https://www.tracetogether.gov.sg/
 
 
 # Anforderungen zur Corona-App
