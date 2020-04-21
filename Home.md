@@ -31,6 +31,6 @@ Weitere Aktivitäten:
 * Vor allem zu PEPP-PT, meinungsgetrieben https://nadim.computer/posts/2020-04-17-pepppt.html
 * Zentral vs. dezentraler Ansatz https://netzpolitik.org/2020/welche-technologie-bietet-den-besseren-datenschutz/
 * Vergleich unterschiedlicher App, [aber die verlinkten Daten gibt es nicht](https://www.derstandard.at/story/2000116611974/handy-app-gegen-die-infektion-sollen-wir-buerger-mitmachen) 
-* Podcasts des Otherwise Networks zu den Apps. Bisher eine einführende Folge, insb. zur Technik und eine zweite Folge zu Erfahrungen aus Asien. https://ownw.de/podcast/
+* Podcasts des Otherwise Network zur App-Debatte. Bisher eine einführende Folge, insb. zur Technik und eine zweite Folge zu Erfahrungen aus Asien. https://ownw.de/podcast/
 
 
