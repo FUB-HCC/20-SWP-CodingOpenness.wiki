@@ -26,6 +26,8 @@ Weitere Aktivitäten:
 
 # Corona-App-Ansätze erklärt und diskutiert
 
+* Fachartikel: [Privacy-Preserving Contact Tracing: currentsolutions and open questions](https://eprint.iacr.org/2020/426.pdf) von Qiang Tang (Luxembourg Institute of Science and Technology)
+* Fachartikel: [Analysis of DP3T - Between Scylla and Charybdis](https://eprint.iacr.org/2020/399.pdf) von Serge Vaudenay (EPFL) 
 * [Wie ist eine “Corona-App” zur Identifikation von Hochrisikokontakten aus datenschutzrechtlicher Sicht zu bewerten?](https://freiheitsrechte.org/corona-und-grundrechte/#corona-app)
 * Erklärung des dezentralen Ansatzes in acht Schritten: https://www.republik.ch/2020/04/16/so-funktioniert-eine-corona-tracing-app-die-ihre-privatsphaere-schuetzt
 * Vor allem zu PEPP-PT, meinungsgetrieben https://nadim.computer/posts/2020-04-17-pepppt.html
