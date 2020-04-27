@@ -38,4 +38,8 @@ Weitere Aktivitäten:
 # Weitere interessante Informationen
 
 * Interaktive Datenvisualisierung vom Guardian, die beschreibt wie sich das [Corona-Virus in der Bevölkerung ausbreitet sowie wie sich epidemiologische Kenngrößen auf Infektionsketten auswirken](https://www.theguardian.com/world/datablog/ng-interactive/2020/apr/22/see-how-coronavirus-can-spread-through-a-population-and-how-countries-flatten-the-curve)
+* Richtlinien zur Verwendung von Standort- und Kontaktdaten durch Tracing-Apps und zur Verarbeitung von Daten betreffend der Gesundheit zum Zwecke der wissenschaftlichen Forschung im Rahmen der CoViD-19-Pandemie vom Europäischen Datenschutzausschuss hat: 
+  * https://edpb.europa.eu/sites/edpb/files/files/file1/edpb_guidelines_20200420_contact_tracing_covid_with_annex_en.pdf
+  * https://edpb.europa.eu/sites/edpb/files/files/file1/edpb_guidelines_202003_healthdatascientificresearchcovid19_en.pdf
+
 
