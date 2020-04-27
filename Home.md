@@ -35,4 +35,7 @@ Weitere Aktivitäten:
 * Vergleich unterschiedlicher App, [aber die verlinkten Daten gibt es nicht](https://www.derstandard.at/story/2000116611974/handy-app-gegen-die-infektion-sollen-wir-buerger-mitmachen) 
 * Podcast des Otherwise Network zur App-Debatte. Bisher eine einführende Folge, insb. zur Technik und eine zweite Folge zu Erfahrungen aus Asien. https://ownw.de/podcast/
 
+# Weitere interessante Informationen
+
+* Interaktive Datenvisualisierung vom Guardian, die beschreibt wie sich das [Corona-Virus in der Bevölkerung ausbreitet sowie wie sich epidemiologische Kenngrößen auf Infektionsketten auswirken](https://www.theguardian.com/world/datablog/ng-interactive/2020/apr/22/see-how-coronavirus-can-spread-through-a-population-and-how-countries-flatten-the-curve)
 
