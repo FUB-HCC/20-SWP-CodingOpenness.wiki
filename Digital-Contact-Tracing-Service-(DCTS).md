@@ -19,6 +19,7 @@ Diskutieren Sie den gewählten technischen Ansatz und beschreiben diesen Ansatz 
 
 ## Architektur
 
-## Zugrundliegende Architektur (mit Grafik) 
+## Zugrundliegende Architektur
 
 ## Generellen Kommunikationsablauf
+--> Julius
