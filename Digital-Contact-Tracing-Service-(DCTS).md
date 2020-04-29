@@ -14,4 +14,11 @@ Laut Webseite findet hier eine Kooperation mit ito statt und es gibt eine [App](
 * Aufbewahrungsbeschränkung: Daten dürfen nicht länger als irgendwie nötig aufbewahrt werden
 * Integrität und Vertraulichkeit: Die Daten dürfen nicht von unauthorisierten Parteien verändert oder ausgelesen werden und müssen mit angebrachten technischen Mitteln davor geschützt werden
 
-## Umsetzung
+## Technischer Ansatz
+Diskutieren Sie den gewählten technischen Ansatz und beschreiben diesen Ansatz im Detail im Wiki.
+
+## Architektur
+
+## Zugrundliegende Architektur (mit Grafik) 
+
+## Generellen Kommunikationsablauf
