@@ -19,6 +19,6 @@ Diskutieren Sie den gewählten technischen Ansatz und beschreiben diesen Ansatz 
 
 --> Claas
 ## Zugrundliegende Architektur
---> Bernd
+![](https://app.diagrams.net/)
 ## Generellen Kommunikationsablauf
 --> Julius
