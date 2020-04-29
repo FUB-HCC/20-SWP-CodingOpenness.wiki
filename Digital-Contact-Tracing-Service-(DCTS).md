@@ -19,6 +19,6 @@ Diskutieren Sie den gewählten technischen Ansatz und beschreiben diesen Ansatz 
 
 --> Claas
 ## Zugrundliegende Architektur
-![Architecture](https://user-images.githubusercontent.com/4459428/80650490-5e3b3780-8a74-11ea-8df1-16f81f8e4d9c.png)
+![Architecture](https://user-images.githubusercontent.com/4459428/80650567-87f45e80-8a74-11ea-950a-8a833e935226.png)
 ## Generellen Kommunikationsablauf
 --> Julius
