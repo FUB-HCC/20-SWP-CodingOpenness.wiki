@@ -16,10 +16,8 @@ Laut Webseite findet hier eine Kooperation mit ito statt und es gibt eine [App](
 
 ## Technischer Ansatz
 Diskutieren Sie den gewählten technischen Ansatz und beschreiben diesen Ansatz im Detail im Wiki.
-
-## Architektur
-
+--> Claas
 ## Zugrundliegende Architektur
-
+--> Bernd
 ## Generellen Kommunikationsablauf
 --> Julius
