@@ -22,7 +22,7 @@ Weitere Aktivitäten:
 # Anforderungen zur Corona-App
 
 * [10 Prüfsteine zur Beurteilung der App](https://www.ccc.de/de/updates/2020/contact-tracing-requirements) aus technischer und gesellschaftlicher Perspektive vom [Chaos Computer Club (CCC)](https://www.ccc.de/)
-* [Datenschutz-Folgenabschätzung (DSFA) für eine Corona-App](https://www.fiff.de/presse/dsfa-corona) vom [FIfF](https://www.fiff.de/)
+* [Datenschutz-Folgenabschätzung (DSFA) für eine Corona-App](https://github.com/fiff-de/dsfa-corona) vom [FIfF](https://www.fiff.de/)
 * [Diskussion zum Freiwilligen Tracking (eine Perspektive)](https://netzpolitik.org/2020/warum-freiwilliges-handy-tracking-nicht-funktioniert/)
 
 
