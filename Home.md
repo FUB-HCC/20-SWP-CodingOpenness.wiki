@@ -2,7 +2,7 @@ Dieses Wiki enthält alle für das Softwareprojekt [CodingOpeness: Open Source S
 
 [FAQ zur digitalen Kontaktverfolgung](https://netzpolitik.org/2020/faq-corona-apps-die-wichtigsten-fragen-und-antworten-zur-digitalen-kontaktverfolgung-contact-tracing-covid19-pepppt-dp3t/)
 
-# Technische Ansätze der Corona-App
+# Technische Ansätze der Corona-Tracing-App
 Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umgesetzt werden kann. Wir haben hier keinen Anspruch auf Vollständigkeit, sondern haben diese Liste nur zur eigenen Diskussion angelegt. Im Rahmen des Softwareprojekts fokussieren wir vor allem auf Vorschläge aus Deutschland. 
 
 * [[Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)]]
@@ -19,14 +19,14 @@ Weitere Aktivitäten:
 * TraceTogether (Singapur App): https://www.tracetogether.gov.sg/
 
 
-# Anforderungen zur Corona-App
+# Anforderungen zur Corona-Tracing-App
 
 * [10 Prüfsteine zur Beurteilung der App](https://www.ccc.de/de/updates/2020/contact-tracing-requirements) aus technischer und gesellschaftlicher Perspektive vom [Chaos Computer Club (CCC)](https://www.ccc.de/)
 * [Datenschutz-Folgenabschätzung (DSFA) für eine Corona-App](https://github.com/fiff-de/dsfa-corona) vom [FIfF](https://www.fiff.de/)
 * [Diskussion zum Freiwilligen Tracking (eine Perspektive)](https://netzpolitik.org/2020/warum-freiwilliges-handy-tracking-nicht-funktioniert/)
 
 
-# Corona-App-Ansätze erklärt und diskutiert
+# Corona-Tracing-App-Ansätze erklärt und diskutiert
 
 * Fachartikel: [Privacy-Preserving Contact Tracing: currentsolutions and open questions](https://eprint.iacr.org/2020/426.pdf) von Qiang Tang (Luxembourg Institute of Science and Technology)
 * Fachartikel: [Analysis of DP3T - Between Scylla and Charybdis](https://eprint.iacr.org/2020/399.pdf) von Serge Vaudenay (EPFL) 
@@ -39,6 +39,7 @@ Weitere Aktivitäten:
 
 # Weitere interessante Informationen
 
+* Die Außeruniversitären Forschungseinrichtungen (Leibniz, MPG, Helmholtz und Fraunhofer) haben [eine gemeinsame Stellungnahme](https://www.mpg.de/14760567/28-04-2020_Stellungnahme_Teil_02.pdf?wt_zmc=nl.int.zonaudev.zeit_online_chancen_w3.d_30.04.2020.nl_ref.zeitde.bildtext.link.20200430&utm_medium=nl&utm_campaign=nl_ref&utm_content=zeitde_bildtext_link_20200430&utm_source=zeit_online_chancen_w3.d_30.04.2020_zonaudev_int) über erforderliche Strategien zur Eindämmung von Covid-19 veröffentlicht (28.04.2020). 
 * [Open Data Watch stellt ausgewählte Artikel, Visualisierungen und andere Informationen zu CoViD-19 zusammen (Liste wird aktualisiert)](https://opendatawatch.com/what-is-being-said/data-in-the-time-of-covid-19/)
 * Interaktive Datenvisualisierung vom Guardian, die beschreibt wie sich das [Corona-Virus in der Bevölkerung ausbreitet sowie wie sich epidemiologische Kenngrößen auf Infektionsketten auswirken](https://www.theguardian.com/world/datablog/ng-interactive/2020/apr/22/see-how-coronavirus-can-spread-through-a-population-and-how-countries-flatten-the-curve)
 * Richtlinien zur Verwendung von Standort- und Kontaktdaten durch Tracing-Apps und zur Verarbeitung von Daten betreffend der Gesundheit zum Zwecke der wissenschaftlichen Forschung im Rahmen der CoViD-19-Pandemie vom Europäischen Datenschutzausschuss hat: 
