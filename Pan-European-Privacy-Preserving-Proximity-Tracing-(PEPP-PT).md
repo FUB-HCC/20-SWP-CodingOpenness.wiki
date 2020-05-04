@@ -13,3 +13,9 @@ Weiterführende Informationen:
 WIP Diagramme:
 ![Architekturdiagram](https://user-images.githubusercontent.com/1636532/80860244-b89bea00-8c66-11ea-9d0c-f305310e3f70.png)
 ![Kommunikationsdiagram](https://user-images.githubusercontent.com/1636532/80861428-cd7c7b80-8c6e-11ea-9222-cc9deae3f7ef.png)
+
+## Kritik an PEPP-PT
+Der Chaos Cumputer Club (CCC) übt in einem [offenen Brief](https://www.ccc.de/system/uploads/299/original/Offener_Brief_Corona_App_Bundeskanzleramt.pdf) an Kanzleramtsminister Helge Braun Kritik an PEPP-PT.
+Vor allem wird der Datenschutz des Softwaregerüsts kritisert. Auch kritisiert der CCC, dass im Zuge der Diskussion um die App Erwartungen geschürt werden, die womöglich nicht eingehalten werden können und bittet darum, dass sich die Entscheidungsträger für eine Lösung entscheiden, die von den Anbietern der Smartphoneetriebssysteme auch unterstützt werden.  
+Der CCC favorisiert eine dezentrale Lösung warnt davor, dass bei einer zentralen Lösung wie PEPP-PT der damit verbundenen fehlende Datenschutz zusammen mit einem fehlenden technischen Schutz vor Zweckentfremdung der Daten zu einer fehlenden Akzeptanz führen kann. Außerdem sie eine Deanonymisierung von Infizierten Personen bei einem dezantralen Ansatz deutlich aufwändiger als bei einem Zentralen.  
+Der CCC bittet darum, dass durch transparente Konzepte, einer quelloffenen Programmierung und die Zusammenarbeit mit Google und Apple die erfolgschancen der App zu erhöhen.
