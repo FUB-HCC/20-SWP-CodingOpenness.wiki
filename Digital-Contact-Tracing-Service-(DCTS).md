@@ -31,4 +31,4 @@ Die gesammte Kommunikation mit dem Server funktioniert verschlüsselt und Datens
 ## Zugrundliegende Architektur
 ![Architecture](https://user-images.githubusercontent.com/4459428/80650567-87f45e80-8a74-11ea-950a-8a833e935226.png)
 ## Generellen Kommunikationsablauf
---> Julius
+![uml_DCTS (3)](https://user-images.githubusercontent.com/4459428/80958477-6513d280-8e05-11ea-8d63-14c65dbe8d31.png)
