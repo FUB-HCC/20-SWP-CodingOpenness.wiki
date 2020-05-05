@@ -17,10 +17,10 @@ Kommunikationsdiagram
 
 ![Kommunikationsdiagram](https://user-images.githubusercontent.com/1636532/80861428-cd7c7b80-8c6e-11ea-9222-cc9deae3f7ef.png)
 
-Permanente User ID (PUID): wird vom Server erzeugt, kennt nur der Server und der entsprechende Nutzer
-PushNotification ID (PID): wird vom Nutzer erzeugt, wird vom Server verwendet, um den Nutzer zu benachrichtigen, damit dieser nicht regelmäßig nachfragen muss
-temporäre Bluetooth IDs: werden vom Server aus PUID und Secret-Key erzeugt, der Server kann aus der temporären Bluetooth ID auch wieder die PUID berechnen
-TAN für Gesundheitsamt: dies ist der empfohlene Vorschlag für genehmigen des Hochladens, in [PEPP-PT-stop-corona-app-de-tan.pdf](https://github.com/pepp-pt/pepp-pt-documentation/blob/master/10-data-protection/PEPP-PT-stop-corona-app-de-tan.pdf) ist noch eine andere Variante erklärt.
+* Permanente User ID (PUID): wird vom Server erzeugt, kennt nur der Server und der entsprechende Nutzer
+* PushNotification ID (PID): wird vom Nutzer erzeugt, wird vom Server verwendet, um den Nutzer zu benachrichtigen, damit dieser nicht regelmäßig nachfragen muss
+* temporäre Bluetooth IDs: werden vom Server aus PUID und Secret-Key erzeugt, der Server kann aus der temporären Bluetooth ID auch wieder die PUID berechnen
+* TAN für Gesundheitsamt: dies ist der empfohlene Vorschlag für genehmigen des Hochladens, in [PEPP-PT-stop-corona-app-de-tan.pdf](https://github.com/pepp-pt/pepp-pt-documentation/blob/master/10-data-protection/PEPP-PT-stop-corona-app-de-tan.pdf) ist noch eine andere Variante erklärt.
 
 ## Kritik an PEPP-PT
 Der Chaos Computer Club (CCC) übt in einem [offenen Brief](https://www.ccc.de/system/uploads/299/original/Offener_Brief_Corona_App_Bundeskanzleramt.pdf) an Kanzleramtsminister Helge Braun Kritik an PEPP-PT.
