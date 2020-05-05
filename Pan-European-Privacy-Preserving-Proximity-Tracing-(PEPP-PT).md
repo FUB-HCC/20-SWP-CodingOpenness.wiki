@@ -17,8 +17,17 @@ Kommunikationsdiagram
 
 ![Kommunikationsdiagram](https://user-images.githubusercontent.com/1636532/80861428-cd7c7b80-8c6e-11ea-9222-cc9deae3f7ef.png)
 
+Permanente User ID (PUID): wird vom Server erzeugt, kennt nur der Server und der entsprechende Nutzer
+PushNotification ID (PID): wird vom Nutzer erzeugt, wird vom Server verwendet, um den Nutzer zu benachrichtigen, damit dieser nicht regelmäßig nachfragen muss
+temporäre Bluetooth IDs: werden vom Server aus PUID und Secret-Key erzeugt, der Server kann aus der temporären Bluetooth ID auch wieder die PUID berechnen
+TAN für Gesundheitsamt: dies ist der empfohlene Vorschlag für genehmigen des Hochladens, in [PEPP-PT-stop-corona-app-de-tan.pdf](https://github.com/pepp-pt/pepp-pt-documentation/blob/master/10-data-protection/PEPP-PT-stop-corona-app-de-tan.pdf) ist noch eine andere Variante erklärt.
+
 ## Kritik an PEPP-PT
 Der Chaos Computer Club (CCC) übt in einem [offenen Brief](https://www.ccc.de/system/uploads/299/original/Offener_Brief_Corona_App_Bundeskanzleramt.pdf) an Kanzleramtsminister Helge Braun Kritik an PEPP-PT.
-Vor allem wird der Datenschutz des Softwaregerüsts kritisiert. Auch kritisiert der CCC, dass im Zuge der Diskussion um die App Erwartungen geschürt werden, die womöglich nicht eingehalten werden können und bittet darum, dass sich die Entscheidungsträger für eine Lösung entscheiden, die von den Anbietern der Smartphoneetriebssysteme auch unterstützt werden.  
-Der CCC favorisiert eine dezentrale Lösung warnt davor, dass bei einer zentralen Lösung wie PEPP-PT der damit verbundenen fehlende Datenschutz zusammen mit einem fehlenden technischen Schutz vor Zweckentfremdung der Daten zu einer fehlenden Akzeptanz führen kann. Außerdem sie eine Deanonymisierung von infizierten Personen bei einem dezantralen Ansatz deutlich aufwändiger als bei einem Zentralen.  
-Der CCC bittet darum, dass durch transparente Konzepte, einer quelloffenen Programmierung und die Zusammenarbeit mit Google und Apple die erfolgschancen der App zu erhöhen.
+Vor allem wird der Datenschutz des Softwaregerüsts kritisiert. Auch kritisiert der CCC, dass im Zuge der Diskussion um die App Erwartungen geschürt werden, die womöglich nicht eingehalten werden können und bittet darum, dass sich die Entscheidungsträger für eine Lösung entscheiden, die von den Anbietern der Smartphonebetriebssysteme auch unterstützt werden.  
+Der CCC favorisiert eine dezentrale Lösung warnt davor, dass bei einer zentralen Lösung wie PEPP-PT der damit verbundenen fehlende Datenschutz zusammen mit einem fehlenden technischen Schutz vor Zweckentfremdung der Daten zu einer fehlenden Akzeptanz führen kann. Außerdem sie eine Deanonymisierung von infizierten Personen bei einem dezentralen Ansatz deutlich aufwändiger als bei einem Zentralen.  
+Der CCC bittet darum, dass durch transparente Konzepte, einer quelloffenen Programmierung und die Zusammenarbeit mit Google und Apple die Erfolgschancen der App zu erhöhen.
+
+## Probleme im Detail
+Die temporären Bluetooth-IDs werden vom Server im voraus für z.B. 2 Tage generiert, d.h. der User braucht regelmäßig min. in diesem Abstand eine Internetverbindung, damit die App weiter funktioniert.
+Ein bestätigter Infizierter lädt nicht nur eigene Daten hoch, sondern auch die temporären Bluetooth-IDs der Personen denen er begegnet ist. Diese können vom Server entschlüsselt werden, wodurch der Server genau weiß, welche Nutzer Kontakt haben. Dies ist ein wesentlicher Unterschied zu anderen Vorschlägen, wo nur ein Nutzer selber weiß, ob er Kontakt hatte oder nicht.
