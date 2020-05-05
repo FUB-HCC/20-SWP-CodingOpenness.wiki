@@ -10,8 +10,11 @@ Weiterführende Informationen:
 * [Artikel von Netzpolitik/Chris Köver](https://netzpolitik.org/2020/diese-handy-technologie-soll-covid-19-ausbremsen/) (01.04.2020)
 
 ----------------------------------------------
-WIP Diagramme:
-![Architekturdiagram](https://user-images.githubusercontent.com/1636532/80860244-b89bea00-8c66-11ea-9d0c-f305310e3f70.png)
+Architekturdiagram
+
+![Architekturdiagram](https://user-images.githubusercontent.com/1636532/81082424-94087200-8ef3-11ea-8dc8-cc556f2705ea.png)
+Kommunikationsdiagram
+
 ![Kommunikationsdiagram](https://user-images.githubusercontent.com/1636532/80861428-cd7c7b80-8c6e-11ea-9222-cc9deae3f7ef.png)
 
 ## Kritik an PEPP-PT
