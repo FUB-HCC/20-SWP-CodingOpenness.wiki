@@ -36,10 +36,10 @@ Sowohl Google als auch Apple bauen auf der Arbeit von DP-3T bei der [Bereitstell
 ## Grafik
 ![](https://i.imgur.com/s1i2Tm1.png)
 
-## Klassendiagramm
+## Klassendiagramm (Struktur-UML)
 ![](https://i.imgur.com/7btKKey.png)
 
-## UML
+## Sequenzdiagramm (Verhaltens-UML)
 ![](https://i.imgur.com/xo2a3Wd.jpg)
 ![](https://i.imgur.com/4No8xf0.jpg)
 
