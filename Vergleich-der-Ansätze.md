@@ -3,17 +3,21 @@ Die Kriterien lassne sich zunächst in drei große Themenbereiche unterteilen:
 
 ## Architektur
 
-* Zugrundeliegendes Prinzip (das ist ein Test)
-* Ort der Speicherung der IDs
+### Zugrundeliegendes Prinzip
+Das zugrundeliegende Prinzip beschreibt den tehnologischen Standard, nach welchem die Daten ausgetauscht und gespeichert werden. Das Prinzip ist sehr ausschlaggebend für für den Grad des Datenschutzes, weswegen man mittlerweile in zwei Hauptströme unterscheiden kann: dem **zentralem Prinzip** und dem **dezentralem Prinzip**.
+
+### Ort der Speicherung der IDs
+Der Ort der Speicherung der IDs gibt an, wo die Ephermal IDs (kurz: IDs), respektive die sich stetig erneurnden IDs, gespeichert werden. Je nach Prinzip werden die IDs entweder direkt auf dem Smartphone des App-Users oder auf einem zentralem Server gespeichert. 
+
 * Ort des Vergleichs
 * Ort der Rechenleistung (wo wird aus (SK,t) die EphID berechnet)
 * Verfahren bei Aktualisierungen 
 
-| Kriterium  | PEPP-PT      | PEPP-PT  | DCTS    |
-| -----------| -------------| -------- | ------- |
-| <details><summary>Zugrundeliegendes Prinzip</summary>lorem ipsum</details>  | <details><summary>Zentral</summary>Daten werden zentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary>Dezentral</summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary>Dezentral</summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> |
-| crit2      | centered      |   $12 |
-| crit3      | are neat      |    $1 |
+| Kriterium  | PEPP-PT      | DP3T         | DCTS          |
+| -----------| -------------| -------------| -------------|
+| <details><summary><b>Zugrundeliegendes Prinzip</b></summary>...beschreibt den tehnologischen Standard, nach welchem die Daten ausgetauscht und gespeichert werden.</details>  | <details><summary><b>Zentral</b></summary>Daten werden zentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary><b>Dezentral</b></summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary><b>Dezentral</b></summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> |
+| <details><summary><b>Ort der Speicherung der IDs</b></summary>...gibt an, wo die Ephermal IDs (kurz: IDs), respektive die sich stetig erneurnden IDs, gespeichert werden.</details>  | <details><summary><b>Server</b></summary>Daten werden zentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary><b>Smartphone</b></summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> | <details><summary><b>Smartphone</b></summary>Daten werden dezentral auf einem Server oder ein Backend an Servern gespeichert.</details> |
+| <details><summary><b>Ort des Vergleichs</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 
 ## Kommunikationsablauf
 * Verschlüsselung der Kommunikation 
@@ -30,6 +34,15 @@ Die Kriterien lassne sich zunächst in drei große Themenbereiche unterteilen:
 * Zweitkontaktverfolgung
 
 
+| Kriterium  | PEPP-PT      | DP3T         | DCTS          |
+| -----------| -------------| -------------| -------------|
+| <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Art der Benachrichtigung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Identifizierung der App-User durch Server</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+
+
+
 ## Privatsphäre und Transparenz
 * Wer entscheidet über Datenübertragung
 * Kontakt-Graph-Generierung
@@ -39,6 +52,13 @@ Die Kriterien lassne sich zunächst in drei große Themenbereiche unterteilen:
 * Haltung gegenüber Open Source
 * Kommerzialisierung
 * Status Quo Apple / Google Schnittstellen
+
+| Kriterium  | PEPP-PT      | DP3T         | DCTS          |
+| -----------| -------------| -------------| -------------|
+| <details><summary><b>Wer entscheidet über Datenübertragung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Kontakt-Graph-Generierung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Wie lange werden die Dtaen gespeichert</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+
 
 
 # Quellen
