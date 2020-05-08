@@ -9,6 +9,8 @@ Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umg
 * [[Decentralized Privacy-Preserving Proximity Tracing protocol (DP-3T)]]
 * [[Digital Contact Tracing Service (DCTS)]]
 
+[[Vergleich der Ansätze]]
+
 Weitere dezentrale Methoden zur Wahrung der Privatsphäre:
 * TCN Coalition: https://tcn-coalition.org/ 
 * PACT (MIT): https://pact.mit.edu/ 
