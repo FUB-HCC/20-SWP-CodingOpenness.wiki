@@ -3,7 +3,7 @@ Die Kriterien lassne sich zunächst in drei große Themenbereiche unterteilen:
 
 ## Architektur
 
-* Zugrundeliegendes Prinzip 
+* Zugrundeliegendes Prinzip (das ist ein Test)
 * Ort der Speicherung der IDs
 * Ort des Vergleichs
 * Ort der Rechenleistung (wo wird aus (SK,t) die EphID berechnet)
