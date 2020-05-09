@@ -44,14 +44,29 @@ Der Ort der Speicherung der IDs gibt an, wo die Ephermal IDs (kurz: IDs), respek
 
 
 ## Privatsphäre und Transparenz
-* Wer entscheidet über Datenübertragung
-* Kontakt-Graph-Generierung
-* Wie lange werden die Daten gespeichert
-* Was sieht der Server-Betreiber
-* Was sieht die App
+###Datenspeicherung - wo liegen welche Daten
+* Was sieht der Server-Betreiber für Daten?
+* Was sieht die App für Daten?
+* Wie lange werden die Daten gespeichert (Client/Server)
+* Wer entscheidet über Datenübertragung bei Infektion?
+
+### Nutzung der Daten
+* Wie werden meine Daten verwendet?
+* Kontakt-Graph-Generierung aus Daten, die auf dem Server gespeichert sind
+* Missbrauchsmöglichkeiten
+
+### Sicherheit der Daten
+* Wie werden meine Daten gesichert?
+* Welche Angriffe sind möglich, welcher Schaden wird angerichtet?
+* Kann jeder meine Daten als infiziert hochladen?
+* Was passiert, wenn der Server gehackt wird?
+* Was passiert, wenn meine App gehackt wird?
+
+### Nicht-technische Vergleichskriterien (Arbeitstitel)
 * Haltung gegenüber Open Source
 * Kommerzialisierung
 * Status Quo Apple / Google Schnittstellen
+
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS          |
 | -----------| -------------| -------------| -------------|
