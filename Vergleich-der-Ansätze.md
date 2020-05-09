@@ -34,19 +34,29 @@ Das Verfahren bei Aktualisierungen gibt an, wie einfach bzw. problematisch bspw.
 | <details><summary><b>Verfahren bei Aktualisierungen</b></summary>...gibt an, auf welcher Instanz die Infektionsrisikoberechnung erfolgt.</details>  | <details><summary><b>Broadcast an alle Geräte</b></summary>Zentrale Server entsendet das Update an alle Geräte.</details> | <details><summary><b>Pull je Gerät</b></summary>Die Nutzer\*innen der App müssen dem Update manuell zustimmen.</details> | <details><summary><b>Pull je Gerät</b></summary>Die Nutzer\*innen der App müssen dem Update manuell zustimmen.</details> |
 
 ## Kommunikationsablauf
-* Verschlüsselung der Kommunikation 
-* Art der Benachrichtigung (Push VS Poll)
-* Identifizierung der App-User durch Server
-* Übertragene Datenmenge (Bloom-Filter)
-* Bestätigung der Infizierung (durch bspw. Arzt/KH/Labor)
-* Interoperabilität mit anderen Apps / Ansätzen
-* Austausche der IDs
-* Benachrichtigung der User*innen
-* GPS-Tracing
-* BLE-Nutzung
-* MAC-Adressen-Übertragung
-* Zweitkontaktverfolgung
-
+### Verschlüsselung der Kommunikation
+Hier sollte man erklären welches Prinzip bei der Übertragung der Daten verwendet wird.Darunter sollte man verstehen nicht die eigentliche Kriptierung der Datenmenge, sondern den ganzen Ablauf, der zu dem sicheren Kommunikation zwischen zwei Akteuren/Оbjekten im System beibringt. Dieses Transfer von Datenmengen kann zwischen dem Server und das App oder zwischen zwei Instanzen des Apps auf zwei Geräten von zwei Nutzer stattfinden.  
+### Art der Benachrichtigung (Push VS Poll)
+Die Frage, ob man die Information auf dem Server hochlädt (ein Push macht) oder die Daten vom Server local auf seinem Händy herunterlädt (ein Pull macht).
+### Identifizierung der App-User durch Server (Zuweisung von ID's)
+Die Zuweisung und Anzahl der temporären und nichttemporären ID's und die Methode, die auf dem Server angewendet wird, um den Benutzern ihre Appdaten zuweisen zu können, ohne die als Person indefizieren zu können.
+### Übertragene Datenmenge (Bloom-Filter)
+Im Unterschied zu dem Verschlüsselung der Kommunikation sollte sich man hier sich mehr auf die Verschlüsselung der Daten und der eigenlichen Typ der Daten Gedanken machen, die übertragen werden.
+### Bestätigung der Infizierung (durch bspw. Arzt/KH/Labor)
+Die Bestätigung der Infezierung erfolgt auf verschiedenen Weisen (z.B. der Nutzer ladet seine Daten mithilfe eines TAN Verfahrens oder ein Labor ladet die Daten nach der Feststellung der Infezierung). In diesem Abschnitt wird die Herangehensweise dafür erwähnt.
+### Interoperabilität mit anderen Apps / Ansätzen
+### Austausche der IDs
+Welche IDs werden zwischen zwei Nutzergerätenapps ausgetauscht. Hier geht es nicht mehr um den Austausch mit dem Server, sondern mehr um den Austausch zwischen zwei Endgeräten und wie die IDs der Kontaktpersonen gesammelt werden.
+### Benachrichtigung der User*innen
+Sollte die Benachrichtigung automatisch erfolgen (z.B. mit Hilfe eines Push-Notification Service, die schon die Kontaktpersonen auf dem Backend speichert) oder nur wenn der Nutzer die nach der Infezierung freiwillig hochlädt.
+### GPS-Tracing
+Sollte GPS-Tracing auch über das App erfolgen.
+### BLE-Nutzung
+Wird Bluetooth Low Energy in diesem Ansatz als Haupttechnologie verwendet.
+### MAC-Adressen-Übertragung
+Werden MAC-Adressen bei dem Verfahren während der Kommunikation zwischen zwei Akteure bekanntgegeben.
+### Zweitkontaktverfolgung
+Ist es möglich Zweitkontaktverfolgung zu ersetzen,welcher Ansatz wird bei der Zweitkontaktverfolgung verwendet und unter welchen Umständen (ist es mit der Zustimmung des ersten Kontaktpersons oder nicht).
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS          |
 | -----------| -------------| -------------| -------------|
