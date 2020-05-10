@@ -45,6 +45,7 @@ Im Unterschied zu dem Verschlüsselung der Kommunikation sollte sich man hier si
 ### Bestätigung der Infizierung (durch bspw. Arzt/KH/Labor)
 Die Bestätigung der Infezierung erfolgt auf verschiedenen Weisen (z.B. der Nutzer ladet seine Daten mithilfe eines TAN Verfahrens oder ein Labor ladet die Daten nach der Feststellung der Infezierung). In diesem Abschnitt wird die Herangehensweise dafür erwähnt.
 ### Interoperabilität mit anderen Apps / Ansätzen
+Die Möglichkeit soll bestehen, dass zwei Nutzer BLE Signals zur Proximity tracing unabhängig von dem heruntergeladenen App empfangen werden können. Dieser Punkt ist wichtig, weil es ist zu erwarten, dass in den verchiedenen Ländern, verschiedene Apps benutzt werden (da man verschiedene Anforderungen zur Privatsphäre und Features haben kann), aus dem Grund sollte man unabhängig davon Interoperabilität auf internationale Ebene/ zwischen verschiedenen Apps erlauben. 
 ### Austausche der IDs
 Welche IDs werden zwischen zwei Nutzergerätenapps ausgetauscht. Hier geht es nicht mehr um den Austausch mit dem Server, sondern mehr um den Austausch zwischen zwei Endgeräten und wie die IDs der Kontaktpersonen gesammelt werden.
 ### Benachrichtigung der User*innen
@@ -60,10 +61,11 @@ Ist es möglich Zweitkontaktverfolgung zu ersetzen,welcher Ansatz wird bei der Z
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS          |
 | -----------| -------------| -------------| -------------|
-| <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>TLS/OAuth2.0/Open Broadcast</b></summary>TLS verwendet bei der Kommunikation zwischen - Backend/App, Backend/Push-Notification service (keine Payload-dateien transferiert, nur als Signalmechanism verwendet),Gesundheitsamtmitarbeiter oder Laboren/Backend. Broadcast kann nur zwischen zwei Apps verwendet werden und ist keine gesicherte Kommunikation.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 | <details><summary><b>Art der Benachrichtigung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 | <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 | <details><summary><b>Identifizierung der App-User durch Server</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+
 
 
 
