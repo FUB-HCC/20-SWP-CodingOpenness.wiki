@@ -41,14 +41,14 @@ Der Ort der Speicherung der IDs gibt an, wo die Ephermal IDs (kurz: IDs), respek
 | <details><summary><b>Verschlüsselung der Kommunikation</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 | <details><summary><b>Identifizierung der App-User durch Server</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
 
-
-
+----
 ## Privatsphäre und Transparenz
-###Datenspeicherung - wo liegen welche Daten
+### Datenspeicherung - wo liegen welche Daten
 * Was sieht der Server-Betreiber für Daten?
 * Was sieht die App für Daten?
 * Wie lange werden die Daten gespeichert (Client/Server)
 * Wer entscheidet über Datenübertragung bei Infektion?
+* Welche Daten gebe ich von mir preis (das ist im Prinzip das, was der Nutzer wissen will. Wie bekommen wir diese Frage formuliert/aufgeteilt, sodass der Nutzer eine klare Antwort darauf bekommt?)
 
 ### Nutzung der Daten
 * Wie werden meine Daten verwendet?
@@ -70,14 +70,16 @@ Der Ort der Speicherung der IDs gibt an, wo die Ephermal IDs (kurz: IDs), respek
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS          |
 | -----------| -------------| -------------| -------------|
-| <details><summary><b>Wer entscheidet über Datenübertragung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Kontakt-Graph-Generierung</b></summary>...lorem ipsum.</details>  | <details><summary><b>ja</b></summary>Lorem ipsum.</details> | <details><summary><b>nein</b></summary>Lorem ipsum.</details> | <details><summary><b>optional</b></summary>Falls Kontaktpersonen eigenen Status hochladen für die Zweikontaktverfolgung</details> |
-| <details><summary><b>Wie lange werden die Daten gespeichert</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Was sieht der Server-Betreiber</b></summary>...lorem ipsum.</details>  | <details><summary><b>Infizierte Nutzer (falls hochgeladen) + deren Kontakte</b></summary>Lorem ipsum.</details> | <details><summary><b>Infizierte Nutzer (falls hochgeladen)</b></summary>Lorem ipsum.</details> | <details><summary><b>Infizierte Nutzer (falls hochgeladen) + Zweitkontakte (falls hochgeladen)</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Was sieht die App</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Haltung gegenüber Open Source</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Kommerzialisierung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Status Quo Apple / Google Schnittstellen</b></summary>...lorem ipsum.</details>  | <details><summary><b>nein?</b></summary>Lorem ipsum.</details> | <details><summary><b>ja?</b></summary>Lorem ipsum.</details> | <details><summary><b>ja?</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Welche Daten sieht der Server-Betreiber</b></summary>Welche Daten in welcher Form liegen auf dem Server?</details>  | <details><summary><b>IDs infizierter Nutzer, alle den Infizierten begegneten IDs, Permanente UserID, Push-Notification ID</b></summary>Der Infizierte selbst läd diese IDs nach Bestätigung durch den Arzt hoch.</details> | <details><summary><b>IDs infizierter Nutzer</b></summary>Nach Bestätigung durch den Arzt läd der Infizierte seine IDs hoch.</details> | <details><summary><b>IDs infizierte Nutzer + Zweitkontakte</b></summary>Nach Bestätigung durch Arzt kann der Infizierte seine ID hochladen. Wenn ein Kontakt mit einem Infizierten bestand, kann der Nutzer entscheiden auch seine IDs als "potentiell infiziert" hochzuladen.</details> |
+| <details><summary><b>Welche Daten sieht die App</b></summary>Welche personenbezogenen Daten liegen auf dem Gerät des Nutzers?</details>  | <details><summary><b>Permanente UserID, PushNotification ID, IDs aller Begegnungen</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>li</details> | <details><summary><b>Temporärer Seed, Temporäre IDs, IDs der Begegnungen</b></summary>Der Temporäre Seed wird täglich gewechselt, daraus werden die temporären IDs erstellt, die ausgetauscht werden.</details> |
+| <details><summary><b>Wie lange werden die Daten gespeichert</b></summary>lorem iupsum</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>2-3 Wochen</b></summary>Ausgehend von der möglichen Inkubationszeit. Kann angepasst werden.</details> |
+| <details><summary><b>Wer entscheidet über Datenübertragung bei Infektion?</b></summary>Infizierter nach Authorisierung</details>  | <details><summary><b>Infizierter nach Authorisierung</b></summary>Infizierter nach Authorisierung</details> | <details><summary><b>Infizierter nach Authorisierung</b></summary>Lorem ipsum.</details> | <details><summary><b>Infizierter nach Authorisierung</b></summary>Lorem ipsum.</details> |
+||
+| <details><summary><b>Kontakt-Graph-Generierung</b></summary>...lorem ipsum.</details>  | <details><summary><b>ja</b></summary>Durch die permanente UserID kann ein Graph aller Begegnungen mit IDs erstellt werden, die wiederum auf eine permanente UserID zurückgeführt werden können. </details> | <details><summary><b>Nein</b></summary>Warum nicht?</details> | <details><summary><b>Nein</b></summary>Die Hochgeladenen IDs und Seeds lassen keine Rückschlüsse auf den Nutzer zu, da diese zufällig generiert werden. Bei Überprüfen auf Kontakt mit Infizierten wird lediglich festgestellt, dass es Kontakt gab, aber nicht mit wem (mit welcher ID). Das Hochladen für Zweitkontaktverfolgung ist ebenfalls nicht an rückverfolgbare IDs geknüpft. </details> |
+||
+| <details><summary><b>Haltung gegenüber Open Source</b></summary>...lorem ipsum.</details>  | <details><summary><b>Wird vorgeworfen, nicht nach Transparenz zu streben.</b></summary>Lorem ipsum.</details> | <details><summary><b>Abspaltung von PEPP-PT</b></summary>Lorem ipsum.</details> | <details><summary><b>Unterstützt komplett Open-Source</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Kommerzialisierung</b></summary>Was ist damit konkret gemeint?</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Status Quo Apple / Google Schnittstellen</b></summary>...lorem ipsum.</details>  | <details><summary><b>nein?</b></summary>Wird von Gogole/Apple nicht unterstützt</details> | <details><summary><b>ja?</b></summary>Lorem ipsum.</details> | <details><summary><b>ja</b></summary>lorem</details> |
 
 
 
