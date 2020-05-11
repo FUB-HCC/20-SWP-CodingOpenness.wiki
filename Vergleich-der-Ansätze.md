@@ -100,8 +100,11 @@ IDEE: Haltung zu OpenSource und Transparenz (schwer objektiv mit Quellen zu bele
 
 ### Abkürzungen
 User-ID: permanente ID die zu einem User zugeordnet ist (nur PEPP-PT)
+
 Push-ID: Push-Notification-ID (nur PEPP-PT)
+
 BLE-ID: temporäre (<=1 Stunde) Bluetooth-ID
+
 Seed: temporärer (z.b. 1 Tag) Key zum erzeugen von BLE-IDs (nur DP3T, DCTS)
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS         |
