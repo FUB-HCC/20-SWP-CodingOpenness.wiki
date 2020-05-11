@@ -75,29 +75,59 @@ Ist es möglich Zweitkontaktverfolgung zu ersetzen,welcher Ansatz wird bei der Z
 | <details><summary><b>Zweitkontaktverfolgung</b></summary>Ist es möglich Zweitkontaktverfolgung zu ersetzen,welcher Ansatz wird bei der Zweitkontaktverfolgung verwendet und unter welchen Umständen (ist es mit der Zustimmung des ersten Kontaktpersons oder nicht).</details>  | <details><summary><b>Keine Angabe, aber möglich</b></summary>Theoretisch ist es möglich bei diesem Ansatz Zweitkontaktverfolgung zu ersetzen, da die CTD Listen auf dem Backend mitgeteilt werden. Trotzdem ist die Benachrichtigung des zweiten Kontakts vom Risikoschätzung auf dem Server und anderen Faktoren abhängig und wird nicht in der Dokumentation erwähnt. Trotzdem wird es erwähnt, dass fehlerhafte positive Ergebnisse Auswirkung an dem geistigen Zustand des Persons haben könnte, was eigentlich gegen die Zweitkontaktbenachrichtigung sprechen, aber nicht gegen die Zweitkontaktverfolgung.</details> | <details><summary><b>Keine Angabe</b></summary></details> | <details><summary><b>Ja</b></summary>Im Entwurf vorgesehen Durch einen 'zero-knowledge proof' durch den eine Person, die Kontakt mit einer infizierten Person hatte auch Ihre ID's hochladen kann</details> |
 
 
-## Privatsphäre und Transparenz
-* Wer entscheidet über Datenübertragung
-* Kontakt-Graph-Generierung
-* Wie lange werden die Dtaen gespeichert
-* Was sieht der Server-Betreiber
-* Was sieht die App
-* Haltung gegenüber Open Source
-* Kommerzialisierung
-* Status Quo Apple / Google Schnittstellen
 
-| Kriterium  | PEPP-PT      | DP3T         | DCTS          |
+## Privatsphäre und Transparenz
+### Datenspeicherung - wo liegen welche Daten
+Welche Daten gebe ich von mir preis (das ist im Prinzip das, was der Nutzer wissen will. Wie bekommen wir diese Frage formuliert/aufgeteilt, sodass der Nutzer eine klare Antwort darauf bekommt?)
+
+### Nutzung der Daten
+Wie werden meine Daten verwendet?
+Kontakt-Graph-Generierung aus Daten, die auf dem Server gespeichert sind
+Missbrauchsmöglichkeiten
+Pseudo-/Anonymisierung
+IDEE: Werden Daten zweckgebunden erhoben/minimiert
+
+### Sicherheit der Daten
+* Wie werden meine Daten gesichert?
+* Welche Angriffe sind möglich, welcher Schaden wird angerichtet?
+* Kann jeder meine Daten als infiziert hochladen?
+* Was passiert, wenn der Server gehackt wird?
+* Was passiert, wenn meine App gehackt wird?
+
+### Nicht-technische Vergleichskriterien (Arbeitstitel)
+Mitglieder/Kompabilität
+IDEE: Haltung zu OpenSource und Transparenz (schwer objektiv mit Quellen zu belegen)
+
+
+### Abkürzungen
+User-ID: permanente ID die zu einem User zugeordnet ist (nur PEPP-PT)
+Push-ID: Push-Notification-ID (nur PEPP-PT)
+BLE-ID: temporäre (<=1 Stunde) Bluetooth-ID
+Seed: temporärer (z.b. 1 Tag) Key zum erzeugen von BLE-IDs (nur DP3T, DCTS)
+
+| Kriterium  | PEPP-PT      | DP3T         | DCTS         |
 | -----------| -------------| -------------| -------------|
-| <details><summary><b>Wer entscheidet über Datenübertragung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Kontakt-Graph-Generierung</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
-| <details><summary><b>Wie lange werden die Dtaen gespeichert</b></summary>...lorem ipsum.</details>  | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> | <details><summary><b>Lorem ipsum</b></summary>Lorem ipsum.</details> |
+| <b>Welche Daten sieht der Server-Betreiber</b> | <details><summary><b>User-IDs und Push-ID + Status (Infiziert/ Kontakt)</b></summary>Der Status Infiziert/ Kontakt mit Infiziertem ist nur bekannt, falls der Infizierte ihn hochgeladen hat.</details> | <details><summary><b>BLE-IDs infizierter Nutzer</b></summary>Nach Bestätigung durch den Arzt läd der Infizierte seine BLE-IDs hoch.</details> | <details><summary><b>BLE-IDs infizierter Nutzer + Zweitkontakte</b></summary>Nach Bestätigung durch Arzt kann der Infizierte seine BLE-IDs hochladen. Wenn ein Kontakt mit einem Infizierten bestand, kann der Nutzer entscheiden auch seine BLE-IDs als "potentiell infiziert" hochzuladen.</details> |
+| <b>Welche Daten sieht die App</b>  | <b> BLE-IDs (eigene + Kontakte)</b> | <details><summary><b>Seed, BLE-IDs (eigene + Kontakte)</b></summary>Aus dem Seed, der jeden Tag gewechselt wird, können temporäre IDs erzeugt werden.</details> | <details><summary><b>Seed, BLE-IDs (eigene + Kontakte)</b></summary>Der Temporäre Seed wird täglich gewechselt, daraus werden die temporären IDs erstellt, die ausgetauscht werden.</details> |
+| <details><summary><b>Wie lange werden die Daten gespeichert</b></summary>Die Datenspeicherung auf dem Server kann der Nutzer nicht prüfen, aber lokale Daten könnten z.b. per modifizierter App regelmäßig gelöscht werden.</details>| <details><summary><b>keine Angabe</b></summary></details> | <details><summary><b>keine Angabe</b></summary></details> | <details><summary><b>2-3 Wochen</b></summary>Ausgehend von der möglichen Inkubationszeit. Kann angepasst werden.</details> |
+| <details><summary><b>Wer entscheidet über Datenübertragung bei Infektion?</b>siehe auch Bestätigung der Infizierung</summary></details>  | <b>Infizierter nach Authorisierung</b> | <b>Infizierter nach Authorisierung</b> | <b>Infizierter nach Authorisierung</b> |
+| <details><summary><b>Wer entscheidet über Datenübertragung bei Kontakt mit Infiziertem?</b></summary>Aka Zweitkontaktverfolgung</details>  | <details><summary><b>Infizierter nach Authorisierung</b></summary>Der Infizierte lädt seine Kontakte hoch, dies ist nicht optional wenn man sich für hochladen entscheidet.</details> | <b>Daten werden nicht erhoben</b> | <details><summary><b>Kontaktperson entscheidet</b></summary>Wenn man kontakt mit einer infizierten Person hatte, so wird man darüber informiert und hat die Option seine eigenen IDs hochzuladen (siehe Zweitkontaktverfolgung)</details> |
+| <details><summary><b>Wer kann aus der BLE-ID eine User-ID zurückrechnen?</b></summary></details>  | <details><summary><b>Server</b></summary>Die BLE-ID ist eine symmetrisch verschlüsselte User-ID</details> | <details><summary><b>es gibt keine User-ID</b></summary> und die Seeds sind nicht zurückrechenbar</details> | <details><summary><b>es gibt keine User-ID</b></summary> und die Seeds sind nicht zurückrechenbar</details> |
+||
+| <b>Kontakt-Graph-Generierung möglich</b>  | <details><summary><b>ja</b></summary>Alle Nutzer haben permanente User-IDs, bei hochladen der Infizerung kennt der Server die permanten User-IDs der Infizierten + aller seiner Kontakte</details> | <details><summary><b>Nein</b></summary>weil nur eigene IDs hochgeladen werden.</details> | <details><summary><b>Nein</b></summary>weil nur eigene IDs hochgeladen werden. Bei Zweit-Kontakt-Verfolgung wird durch Zero-Knowledge-Proof verhindert, dass Rückschlüsse auf den begeneten Infiziertem gemacht werden können. </details> |
+| <details><summary><b>Pseudo-/Anonymisierung</b></summary></details>  | <details><summary><b>Pseudonymisierung</b></summary>die User-ID ist permanent und auf Server gespeichert, damit + Push-Notification-ID ist eine Identifikation möglich</details> | <details><summary><b>Anonymisierung</b></summary>der Seed ist der einzige konstante und zur Identifikation nutzbare Datenwert, dieser ändert sich jedoch täglich und wird dem Server nur bei Infizierung bekanntgegeben</details> | <details><summary><b>Anonymisierung</b></summary>der Seed ist der einzige konstante und zur Identifikation nutzbare Datenwert, dieser ändert sich jedoch täglich und wird dem Server nur bei Infizierung bekanntgegeben</details> |
+||
+| <details><summary><b>Haltung gegenüber Open Source</b></summary>...lorem ipsum.</details>  | <details><summary><b>Wird vorgeworfen, nicht nach Transparenz zu streben.</b></summary>Lorem ipsum.</details> | <details><summary><b>Abspaltung von PEPP-PT</b></summary>Lorem ipsum.</details> | <details><summary><b>Unterstützt komplett Open-Source</b></summary>Lorem ipsum.</details> |
+| <details><summary><b>Mitglieder</b></summary>Haben bei der Erstellung Firmen mitgearbeitet, die ein kommerzielles Interesse haben können? z.B. Firmen die bereits Erfahrung mit Überwachungssoftware haben,...</details>  | <details><summary><b>viele EU-Unis/Forschungszentren</b></summary>anfangs über 130, inzwischen viele ausgetreten </details> | <details><summary><b>aus PEPP-PT abgespalten</b></summary></details> | <details><summary><b>ito, TU München, TCN Coalition</b></summary></details> |
+| <details><summary><b>Kompatibilität mit Apple / Google Schnittstellen</b></summary> Key werden beim ansatz von Google/Apple lokal erzeugt, siehe auch [hier](https://techcrunch.com/2020/04/24/apple-and-google-update-joint-coronavirus-tracing-tech-to-improve-user-privacy-and-developer-flexibility/)</details>  | <details><summary><b>nein</b></summary>Die zentrale erstellung der Bluetooth-IDs ist mit der Schnittstelle nicht möglich, dadurch muss die App permanent geöffnet sein.</details> | <details><summary><b>ja</b></summary>Die Apple/Google Schnittstelle wurde stark von DP3T inspiriert/ist daran angelehnt</details> | <details><summary><b>ja</b></summary>da ähnlich zu DP3T</details> |
 
 
 
 # Quellen
 
 
-# PEPP-PT
+## PEPP-PT
 
-# D3PT
+## D3PT
 
-# DCTS
+## DCTS
