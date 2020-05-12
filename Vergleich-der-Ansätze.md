@@ -9,13 +9,13 @@ Die Kriterien eines Themenbereiches werden schließlich kurz beschrieben und ans
 **Hinweis**: Alle Tabellen sind interaktiv, wobei sich die Detailbeschreibungen durch Klick auf das Dreieck &#9656; aus- bzw. &#9662; einklappen lassen.
 
 ### Abkürzungen
-User-ID: permanente ID die zu einem User zugeordnet ist (nur PEPP-PT)
+**User-ID:** permanente ID die zu einem User zugeordnet ist (nur PEPP-PT)
 
-Push-ID: Push-Notification-ID (nur PEPP-PT)
+**Push-ID:** Push-Notification-ID (nur PEPP-PT)
 
-BLE-ID: temporäre (<=1 Stunde) Bluetooth-ID
+**BLE-ID:** temporäre (<=1 Stunde) Bluetooth-ID
 
-Seed: temporärer (z.b. 1 Tag) Key zum erzeugen von BLE-IDs (nur DP3T, DCTS)
+**Seed:** temporärer (z.b. 1 Tag) Key zum erzeugen von BLE-IDs (nur DP3T, DCTS)
 
 ## Architektur
 
