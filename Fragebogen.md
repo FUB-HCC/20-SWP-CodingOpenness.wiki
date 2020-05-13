@@ -33,7 +33,7 @@ Ende
 
 ## Fragen zu Benutzerdaten
 Sinn und Zweck: 
-*  Haben z. B. unterschiedliche Bevölkerungsgruppen unterschiedliche Bedenken?
+* Haben z. B. unterschiedliche Bevölkerungsgruppen unterschiedliche Bedenken?
 * Wie ist allgemein die Stimmung der Person zu Corona, Bundesregierung etc.
 * Welche Hindernisse technischer Natur exisiteren?
 ### Demographische Fragen:
@@ -41,10 +41,10 @@ Sinn und Zweck:
 * Geschlecht
 * Berufsfeld
 * Sind Sie in einem der folgenden Bereiche tätig? 
-  *  -Im medizinischen Bereich (Pflege,Artzpraxis,Krankenhaus)  -Im Gemeinschafteinrichtung (Schule,Uni,Kita,..etc)  -Nein ,in keinem der genannten Bereiche
+  *  Im medizinischen Bereich (Pflege,Artzpraxis,Krankenhaus)  -Im Gemeinschafteinrichtung (Schule,Uni,Kita,..etc)  -Nein ,in keinem der genannten Bereiche
 
 * Wie ist Ihre aktuelle Wohnsituation? 
-  * -Allein wohnend  -Zusammen mit Familie  - WG, Mit Freund/in oder Ehepartner/in
+  * Allein wohnend  -Zusammen mit Familie  - WG, Mit Freund/in oder Ehepartner/in
  
 ### Technische Vorraussetzungen
 * Tragen Sie ihr Handy immer bei sich wenn sie sich außerhalb ihrer Wohnung aufhalten     - Immer    - Meistens    - Selten    - Nie / Ich besitze kein Smartphone - Sport (joggen...)
@@ -59,7 +59,7 @@ Sinn und Zweck:
 
 ## Fragen zu Bedenken zur Benutzbarkeit und technische Hürden
 Sinn und Zweck:
-* Würden Sie sich eine Einführung bei der ersten Benutzung der App wünschen?    - Ja    - Nein
+* Würden Sie sich eine Einführung bei der ersten Benutzung der App wünschen?
 * App muss im Vordergrund geöffnet sein
 * Wie stark würde es Sie stören, wenn Bluetooth auf Ihrem Handy aktiviert ist?
 * Akkuverbrauch
@@ -69,8 +69,6 @@ Sinn und Zweck:
 Sinn und Zweck:
 * siehe z.B. [Ist die App sinnvoll?](https://github.com/corona-warn-app/cwa-documentation/issues/25)
 * Wären Sie im Falle einer Corona-Infektion bereit, ihren Corona-Infektionsstatus anonym über die App zu übermitteln, um ihre Mitmenschen zu schützen?
-    - Ja
-    - Nein
 * Falls Ihre Antwort 'Nein' war, gibt es einen bestimmten Grund, warum Sie ihren Corona-Infektionsstatus nicht übermitteln würden? 
 * Wären sie bereit die App bis zum Ende der Corona-Pandemie auf ihrem System zu nutzen?
 * Was wäre Ihnen im Zusammenhang mit der Coronaapp besonders wichtig?
@@ -93,7 +91,7 @@ Sinn und Zweck:
 z.B.
 * Würden sie eine Corona-App auf ihrem Gerät installieren?
 -> gaaaanz viel Informationen geben
-* * Würden sie **jetzt** eine Corona-App auf ihrem Gerät installieren?
+* Würden sie **jetzt** eine Corona-App auf ihrem Gerät installieren?
 oder:
 "Erklärunngstext zu batch-veröffentlichung infizierter IDs" - wie sicher fühlen Sie sich nach dem Text im Bezug auf Ihre Privatsphäre?
 
