@@ -1,6 +1,6 @@
 ToDo bis Montag
 - [ ] Fertig strukturierter Fragebogen
--[ ] Pro Fragencluster ein Ziel formulieren, damit man neue Fragen in diesem Cluster schaffen kann oder alte verwerfen, wenn sie diesem Zweck nicht dienen
+- [ ] Pro Fragencluster ein Ziel formulieren, damit man neue Fragen in diesem Cluster schaffen kann oder alte verwerfen, wenn sie diesem Zweck nicht dienen
 - [ ] Reihenfolge der Fragen
   * Wie erzeugen wir einen guten "Fluss"
   * Wie verhindern wir ein "Abdriften" der Benutzer (+ Kontrollfragen, ob der Nutzer noch aufmerksam ist, Fortschrittsbalken)
