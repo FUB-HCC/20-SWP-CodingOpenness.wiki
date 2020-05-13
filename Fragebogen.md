@@ -16,3 +16,9 @@ Die Fragestellungen von unserem jetzigen Fragebogen (der wohl für den niedrigst
 3. Wie stark wird die Privatsphäre gefühlt eingeschränkt?
 
 Die Fragebögen für Leute mit technischem Hintergrund sollten die Zielfrage haben, ob schwere Begrifflichkeiten richtig verstanden wurden.
+
+
+### Hintergrundinfos über Personen:
+1. Wie ernst nehmen sie das Corona-Virus 
+2. Wie viel vertrauen haben sie in die Bundes/Landesregierung 
+3. Wie beurteilen sie den derzeitigen Kurs der Regierung (zu lasch/zu forsch/genau richtig)
