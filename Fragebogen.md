@@ -7,7 +7,6 @@ ToDo bis Montag
   * Können wir bestimmte Effekte durch die Reihenfolge hervorrufen/vermeiden
 * folgende Informationen beschaffen bis Freitag
   * Qualitativ vs Quantitativ - wie viele Leute werden befragt?
-  * Durchführung: Survey im Internet vs Telefonbefragung
 
 # Ziele des Fragebogens:
 * Herauszufinden wie gut die Leute verstanden haben, was die Nutzung der App bedeutet
