@@ -15,7 +15,7 @@ ToDo bis Montag
 * Wie stark wird die Privatsphäre gefühlt eingeschränkt?
 
 # Aufbau
-## Fragen zu Metadaten
+## Fragen zu Benutzerdaten
 Sinn und Zweck: Haben z. B. unterschiedliche Bevölkerungsgruppen unterschiedliche Bedenken?
 ### Demographische Fragen:
 * Alter (Einzelangabe vs Bereichsauswahl)
