@@ -4,6 +4,10 @@ Wir werden zu den Fragebögen der verschiedenen Wissensstände unterschiedliche 
 * sowie Gründe, warum manche die App nicht wollen und 
 * was wohl die Hauptgründe dafür sind. 
 Falls sich zu manchen Grundfragen keine geeigneten Fragebogen-Fragen erstellen lassen, wird die Grundfrage weggelassen.
+Wissensstände  könnte so aussehen:
+* Teilnehmer mit hohem Wissensstand zum Thema (alle Fachbegriffe abfragen: wie Privatsphäre, Vertrauen in Technik, eingeschätzt wird)
+* Teilnehmer mit durchschnittlichem Wissensstand zum Thema (gutes Mittelmaß an Fragen finden und vorsichtig formulierte Hilfetexte zur Einführung in technische Fragen erstellen)
+* Teilnehmer mit niedrigem Wissensstand zum Thema (hierzu haben wir schon den Prototypen)
 
 Die Fragestellungen von unserem jetzigen Fragebogen (der wohl für den niedrigsten Wissensstand geeignet ist) lauten:
 
