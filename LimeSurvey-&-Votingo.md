@@ -7,7 +7,8 @@
 Export = Auf Fragegruppe gehen oben rechts den Button "Aktuelle Gruppe exportieren".
 Import = Gruppenliste > "Eine Gruppe importieren"
 
-####  Was bedeutet die end URL?
+####  End URL?
+Wenn gewünscht, kann der/die Teilnehmer*in nach erfolgreicher Teilnahme an der Umfrage an eine End URL weitergeleitet werden.
 
 
 ## Votinga
