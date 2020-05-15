@@ -1,38 +1,57 @@
 ## Fragen zu Benutzerdaten
-Sinn und Zweck: 
-* Haben z. B. unterschiedliche Bevölkerungsgruppen unterschiedliche Bedenken?
-* Wie ist allgemein die Stimmung der Person zu Corona, Bundesregierung etc.
-* Welche Hindernisse technischer Natur exisiteren?
+
 ### Demographische Fragen:
-* Alter (Einzelangabe vs Bereichsauswahl)
-* Geschlecht
-* Berufsfeld
+* Wie alt sind Sie?
+Zahlenfeld
+* Welches Geschlecht haben Sie?
+Weiblich/Männlich/Sonstige
+
+----
+Erstmal raus:
 * Sind Sie in einem der folgenden Bereiche tätig? 
   *  Im medizinischen Bereich (Pflege,Artzpraxis,Krankenhaus)  -Im Gemeinschafteinrichtung (Schule,Uni,Kita,..etc)  -Nein ,in keinem der genannten Bereiche
 
 * Wie ist Ihre aktuelle Wohnsituation? 
   * Allein wohnend  -Zusammen mit Familie  - WG, Mit Freund/in oder Ehepartner/in
- 
-### Technische Vorraussetzungen
-* Tragen Sie ihr Handy immer bei sich wenn sie sich außerhalb ihrer Wohnung aufhalten     - Immer    - Meistens    - Selten    - Nie / Ich besitze kein Smartphone - Sport (joggen...)
-* Was für ein Betriebssystem nutzt Ihr Smartphone? ( - iOS (iPhone)    - Android    - sonstige    - keine Angabe)
-* Haben sie schon einmal eine Tracing oder Tracking App verwendet?
-* Welche Apps/Funktionalitäten nutzen sie? (Mehrfachauswahl Dating-Apps, Googlemaps, Car Sharing Apps, mytaxi)
-* nUtzen Sie digitale Bezahlfunktionen ihres Smartphones (Paypal, ...
-* Welche Transparenz-Informationen sollte die App liefern? (Wo werden meine Daten gespeichert, Hersteller, was passiert...)
-* Welche Features sollte die App haben (Benachrichtigung bei Infektion, Kontrolle über eigene Daten, Anzahl und Nähe der Begegnungen pro tag, Deaktivierung, Datenlöschung bei Deinstallation
+ ----
+### Technische Vorraussetzungen - Hindernisse technischer Art erkennen
+* Wie oft tragen Sie ihr Handy bei sich, wenn sie sich außerhalb ihrer Wohnung aufhalten?
+Immer/Meistens/Selten/Nie / Ich besitze kein Smartphone 
 
+* Haben sie schon einmal eine Tracing- oder Tracking-App verwendet?
+Ja/Nein/Weiß nicht
+* Welche Apps/Funktionalitäten nutzen sie? (Mehrfachauswahl 
+Dating-Apps/Google Maps/ Car Sharing Apps/ MyTaxi
+* Nutzen Sie digitale Bezahlfunktionen ihres Smartphones? Mehrfachauswahl
+Paypal/MasterCard/Mit Guthaben/
+* Welche Transparenz-Informationen sollte die App liefern? Mehrfachauswahl
+Wo werden meine Daten gespeichert/ Hersteller der App/ Status(infiziert/nichtinfiziert) / 
+* Welche Features sollte die App haben? Mehrfachauswahl
+Benachrichtigung bei akuter Begegnung mit Infektion/Benachrichtigung wenn ich Infizierten begegnet bin/Amtliche Authorisierung bei Dateienupload/Eigene Entscheidung bei Datei-Upload/Anzahl und Nähe der BLE-Begegnungen /temporäre Deaktivierung des BLE Signals/ Datenlöschung bei Deinstallation/ 
+----
+Erstmal raus:
+* Was für ein Betriebssystem nutzt Ihr Smartphone?
+iOS (iPhone)/Android/Sonstige(Bitte Angeben)
+----
 
 ### Voreingenommenheit, Vorurteile und Erfahrung
 
-* Wie ernst nehmen sie das Corona-Virus 
-* Wie viel vertrauen haben sie in die Bundes/Landesregierung 
-* Wie beurteilen sie den derzeitigen Kurs der Regierung (zu lasch/zu forsch/genau richtig)
-* Haben Sie bereits einen Corona Fall erlebt? (Berühungspunkte, emotionale Beeinflussung herausfinden) - Freunde/Verwandte/Familie/Nein
-* Haben Sie starke Einschränkungen durch die Lockdown Maßnahmen (z.B. Mehrfachauswahl: finanziell, Bewegungsradius, psychische Belastung)
-* In welchen Bereich denken sie dass Corona positive Auswirkungen haben wird im Bereich (Mehrfachauswahl: Umwelt, Beruf, Soziales, Persönliche Beziehungen...)
-* Sind sie schonmal opfer eines geworden (Phishing, spam, pw diebstahl)
+* Für wie bedrohlich halten Sie das Corona-Virus?
+Äußerst bedrohlich / bedrohlich / wenig bedrohlich/ gar nicht bedrohlich
+* Wie beurteilen sie den derzeitigen Kurs der Regierung? 
+Nicht streng genug/zu streng/genau richtig
+* Haben Sie bereits einen Corona Fall erlebt? (Berühungspunkte, emotionale Beeinflussung herausfinden) - Mehrfachauswahl
+Freunde/Verwandte/Familie/Nein
+* Erleben Sie in folgenden Bereichen starke Einschränkungen durch die Lockdown Maßnahmen? Mehrfachauswahl:
+ finanziell/ psychisch/ Familiärer Bereich / Ausbildung, Beruf / Sport und Freizeitgestaltung
 
+* Sind sie bereits Opfer eines Datendiebstahls geworden? Mehrfachauswahl
+Phishing/Spam/Passwort Diebstahl/ ...
+----
+Erstmal raus:
+* Wie viel Vertrauen haben Sie in die Bundes/Landesregierung 
+* In welchen Bereich denken sie dass Corona positive Auswirkungen haben wird im Bereich (Mehrfachauswahl: Umwelt, Beruf, Soziales, Persönliche Beziehungen...)
+----
 ## Fragen zu Bedenken zur Benutzbarkeit und technische Hürden
 Sinn und Zweck:
 * Würden Sie sich eine Einführung bei der ersten Benutzung der App wünschen?
