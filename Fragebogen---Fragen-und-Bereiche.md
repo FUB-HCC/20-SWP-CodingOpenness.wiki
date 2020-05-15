@@ -101,3 +101,7 @@ Erstmal raus
 * Verbesserungsvorschläge/Anmerkungen - wie können wir die App und Transparenz verbessern
 * Was wünschen sie sich noch an infos
 * Anmerkung zum Fragebogen/Interview an sich
+
+## Sonstiges
+* Möchten Sie uns noch eine Rückmeldung zur App oder zu diesem Fragebogen geben?
+Freitext
