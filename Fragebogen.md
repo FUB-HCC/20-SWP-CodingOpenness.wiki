@@ -6,7 +6,6 @@ ToDo bis Montag
   * Wie verhindern wir ein "Abdriften" der Benutzer (+ Kontrollfragen, ob der Nutzer noch aufmerksam ist, Fortschrittsbalken)
   * Können wir bestimmte Effekte durch die Reihenfolge hervorrufen/vermeiden
 * folgende Informationen beschaffen bis Freitag
-  - [ ] Wann und wo treffen wir uns am Freitag?
   - [ ] Qualitativ vs Quantitativ - wie viele Leute werden befragt?
 ----
 # Ziele des Fragebogens:
@@ -48,13 +47,22 @@ Sinn und Zweck:
 ### Technische Vorraussetzungen
 * Tragen Sie ihr Handy immer bei sich wenn sie sich außerhalb ihrer Wohnung aufhalten     - Immer    - Meistens    - Selten    - Nie / Ich besitze kein Smartphone - Sport (joggen...)
 * Was für ein Betriebssystem nutzt Ihr Smartphone? ( - iOS (iPhone)    - Android    - sonstige    - keine Angabe)
+* Haben sie schon einmal eine Tracing oder Tracking App verwendet?
+* Welche Apps/Funktionalitäten nutzen sie? (Mehrfachauswahl Dating-Apps, Googlemaps, Car Sharing Apps, mytaxi)
+* nUtzen Sie digitale Bezahlfunktionen ihres Smartphones (Paypal, ...
+* Welche Transparenz-Informationen sollte die App liefern? (Wo werden meine Daten gespeichert, Hersteller, was passiert...)
+* Welche Features sollte die App haben (Benachrichtigung bei Infektion, Kontrolle über eigene Daten, Anzahl und Nähe der Begegnungen pro tag, Deaktivierung, Datenlöschung bei Deinstallation
 
 
-### Voreingenommenheit und Vorurteile
+### Voreingenommenheit, Vorurteile und Erfahrung
 
 * Wie ernst nehmen sie das Corona-Virus 
 * Wie viel vertrauen haben sie in die Bundes/Landesregierung 
 * Wie beurteilen sie den derzeitigen Kurs der Regierung (zu lasch/zu forsch/genau richtig)
+* Haben Sie bereits einen Corona Fall erlebt? (Berühungspunkte, emotionale Beeinflussung herausfinden) - Freunde/Verwandte/Familie/Nein
+* Haben Sie starke Einschränkungen durch die Lockdown Maßnahmen (z.B. Mehrfachauswahl: finanziell, Bewegungsradius, psychische Belastung)
+* In welchen Bereich denken sie dass Corona positive Auswirkungen haben wird im Bereich (Mehrfachauswahl: Umwelt, Beruf, Soziales, Persönliche Beziehungen...)
+* Sind sie schonmal opfer eines geworden (Phishing, spam, pw diebstahl)
 
 ## Fragen zu Bedenken zur Benutzbarkeit und technische Hürden
 Sinn und Zweck:
@@ -80,7 +88,7 @@ Sinn und Zweck:
 * Fänden Sie es beängstigend, wenn andere über ihren Infektionsstatus Bescheid wüssten?
 * Nutzen Sie ein soziales Netzwerk (Facebook, Instagramm, Youtube...)
 --Anmerkung: Dem Nutzer zu zeigen dass andere Sachen viel schlechter sind als die App muss nicht unbedingt funktionieren. Leute lassen sie nicht leichter überzeugen wenn sie an den Pranger/bloßgestellt werden 
-*Welche Sorgen hätten Sie, wenn Sie Corona Tracking-App verwenden?
+* Welche Sorgen hätten Sie, wenn Sie Corona Tracing-App verwenden?
 * Haben Sie Bedenken, dass die App Ihre Privatsphäre beeinträchtigen würde
 * Bedenken, dass vom Staat Daten abgefangen und ein Kontaktgraph erstellt wird
 * Technisch unzureichende Sicherheitsmaßnahmen (hierzu eine Frage entwerfen, die Halbwissen abfragt)
