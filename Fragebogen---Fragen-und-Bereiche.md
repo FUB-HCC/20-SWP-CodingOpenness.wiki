@@ -81,8 +81,9 @@ Nur wenn Akkuverbrauch ok ist / ...
 Sehr wichtig/wichtig/wenig wichtig/egal
 * Fänden Sie es beängstigend, wenn andere wissen wenn Sie infiziert sind?
 Ja/Nein/Egal
-* Welche Bedenken haben Sie bzeüglich der Beeinträchtigung der App auf Ihre Privatsphäre?? Mehrfachauswahl
+* Welche Bedenken haben Sie bzeüglich der Beeinträchtigung der App auf Ihre Privatsphäre? Mehrfachauswahl
 Staat hat meine Daten/ Es kann ein Kontaktgraph erstellt werden / Die Daten werden anderweitig verwendet / Jeder sieht dass ich infiziert bin / Meine Bewegungen können nachverfolgt werden / Meine Grundrechte werden eingeschränkt / Keine Bedenken
+* Wären Sie bereit zusätzliche Daten zu spenden, wenn dies zur Eindämmung der COVID19-Pandemie beitragen würde? Ja / Nein
 ----
 Erstmal raus/umformulieren
 * Welche Bedneken hätten Sie, wenn Sie Corona Tracing-App verwenden?
