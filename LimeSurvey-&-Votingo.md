@@ -1,4 +1,4 @@
-# Hier werden Erkenntnisse zu LimeSurvey und Votinga gesammelt
+# Hier werden Erkenntnisse zu LimeSurvey und Votingo gesammelt
 
 ## LimeSurvey
 * lorem ipsum
