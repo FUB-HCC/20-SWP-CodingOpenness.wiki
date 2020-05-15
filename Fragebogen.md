@@ -13,7 +13,7 @@ ToDo bis Montag
 * Was sind die Hürden bei der Nutzung der App?
 * Wie kann man diese Hürden beseitigen?
 * Empirische Datenerhebung durch den Fragebogen: Kann durch z.B. Wissenszugabe/Transparenz die Akzeptanz der App erhöht werden?
-* was die technischen Begriffe im Zusammenhang mit der App bedeuten
+* Zusammenhang zwischen technischem Wissen und Skepsis zur App
 * Welche Personengruppen möchten die Corona-App gerne / welche nicht so gerne nutzen?
 * Welche Anforderungen werden an die Corona-App gestellt? Was wird vom Können der App erwartet?
 * Wie stark wird die Privatsphäre gefühlt eingeschränkt?
