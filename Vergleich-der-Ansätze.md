@@ -35,6 +35,7 @@ Weiterführender Artikel: [netzpolitik.org](https://netzpolitik.org/2020/welche-
 
 | Kriterium  | PEPP-PT      | DP3T         | DCTS          |
 | -----------| -------------| -------------| -------------|
+|<details><summary><b>Architektur</b></summary> ...siehe obere Tabelle </details> | <b>Zentral</b> | <b>Dezentral</b> |<b>Dezentral</b> |
 | <details><summary><b>Mitglieder</b></summary> Wer hat bei der Entwicklung mitgewirk, auch achten auf Organisationen mit evtl. anderen Interessen, z.B. Firmen mit Überwachungssoftware, ...</details>  | <details><summary><b>viele EU-Universitäten/ Forschungszentren</b></summary>anfangs über 130, inzwischen viele ausgetreten </details> | <b>aus PEPP-PT abgespalten</b> | <b>ito, TU München, TCN Coalition</b> |
 | <details><summary><b>Kompatibilität mit Apple / Google Schnittstellen</b></summary> Key werden beim ansatz von Google/Apple lokal erzeugt, siehe auch [hier](https://techcrunch.com/2020/04/24/apple-and-google-update-joint-coronavirus-tracing-tech-to-improve-user-privacy-and-developer-flexibility/)</details>  | <details><summary><b>nein</b></summary>Die zentrale erstellung der Bluetooth-IDs ist mit der Schnittstelle nicht möglich, dadurch muss die App permanent geöffnet sein.</details> | <details><summary><b>ja</b></summary>Die Apple/Google Schnittstelle wurde stark von DP3T inspiriert/ist daran angelehnt</details> | <details><summary><b>ja</b></summary>da ähnlich zu DP3T</details> |
 
