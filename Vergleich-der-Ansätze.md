@@ -24,12 +24,12 @@ Die meisten Konzepte/Apps lassen sich in zwei Prinzipien unterteilen (**zentral*
 Weiterführender Artikel: [netzpolitik.org](https://netzpolitik.org/2020/welche-technologie-bietet-den-besseren-datenschutz/)
 
 
-| Kriterium  | PEPP-PT      | DP3T         | DCTS          |
-| -----------| -------------| -------------| -------------|
-| <details><summary><b>Zugrundeliegendes Prinzip</b></summary>...beschreibt den technologischen Standard, nach welchem die Daten ausgetauscht und gespeichert werden.</details>  | <details><summary><b>Zentral</b></summary>Daten werden zentral auf einem Server oder ein Backend an Servern gespeichert und verarbeitet.</details> | <details><summary><b>Dezentral</b></summary>Daten werden dezentral auf den Smartphones der App-User gespeichert und verarbeitet.</details> | <details><summary><b>Dezentral</b></summary>Daten werden dezentral auf den Smartphones der App-User gespeichert und verarbeitet.</details> |
-| <details><summary><b>Ort der Generierung der BLE-IDs</b></summary>...gibt an, wo die BLE-IDs generiert werden.</details>  | <details><summary><b>Server</b></summary>BLE-IDs werden für alle User auf dem Server durch verschlüsseln ihrer User-ID generiert.</details> | <details><summary><b>Smartphone</b></summary>BLE-IDs werden dezentral auf dem Smartphone des Nutzers aus einem Seed berechnet.</details> | <details><summary><b>Smartphone</b></summary>BLE-IDs werden dezentral auf dem Smartphone des Nutzers aus einem Seed berechnet.</details> |
-| <details><summary><b>Ort der Berechnung ob Kontakt</b></summary>...gibt an, wo berechnet/geprüft wird, ob ein Kontakt mit einem Infiziertem stattgefunden hat und wie hoch das Risiko ist.</details>  | <details><summary><b>Server</b></summary>Der Server bestimmt, welche Personen kontakt mit infizierten hatten und wie hoch das Risiko ist.</details> | <details><summary><b>Smartphone</b></summary>Kontakt- und Risikoberechnung erfolgt auf dem jeweiligen Smartphone des App-Nutzers.</details> | <details><summary><b>Smartphone</b></summary>Kontakt- und Risikoberechnung erfolgt auf dem jeweiligen Smartphone des App-Nutzers.</details> |
-| <details><summary><b>Verfahren bei Aktualisierungen</b></summary>...gibt an, wie der Algorithmus zur berechnung von Kontakt/Risiko aktualisiert werden kann</details>  | <details><summary><b>Server-Update</b></summary>Es muss nur der Server aktualisiert werden</details> | <details><summary><b>App-Update</b></summary>Die Nutzer\*innen  müssen die App aktualisieren.</details> | <details><summary><b>App-Update</b></summary>Die Nutzer\*innen  müssen die App aktualisieren.</details> |
+| Kriterium  | Zentral      | Dezentral         |
+| -----------| -------------| -------------|
+| <details><summary><b>Zugrundeliegendes Prinzip</b></summary>...beschreibt den technologischen Standard, nach welchem die Daten ausgetauscht und gespeichert werden.</details>  | <details><summary><b>Zentral</b></summary>Daten werden zentral auf einem Server oder ein Backend an Servern gespeichert und verarbeitet.</details> | <details><summary><b>Dezentral</b></summary>Daten werden dezentral auf den Smartphones der App-User gespeichert und verarbeitet.</details> |
+| <details><summary><b>Ort der Generierung der BLE-IDs</b></summary>...gibt an, wo die BLE-IDs generiert werden.</details>  | <details><summary><b>Server</b></summary>BLE-IDs werden für alle User auf dem Server durch verschlüsseln ihrer User-ID generiert.</details> | <details><summary><b>Smartphone</b></summary>BLE-IDs werden dezentral auf dem Smartphone des Nutzers aus einem Seed berechnet.</details> |
+| <details><summary><b>Ort der Berechnung ob Kontakt</b></summary>...gibt an, wo berechnet/geprüft wird, ob ein Kontakt mit einem Infiziertem stattgefunden hat und wie hoch das Risiko ist.</details>  | <details><summary><b>Server</b></summary>Der Server bestimmt, welche Personen kontakt mit infizierten hatten und wie hoch das Risiko ist.</details> | <details><summary><b>Smartphone</b></summary>Kontakt- und Risikoberechnung erfolgt auf dem jeweiligen Smartphone des App-Nutzers.</details> |
+| <details><summary><b>Verfahren bei Aktualisierungen</b></summary>...gibt an, wie der Algorithmus zur berechnung von Kontakt/Risiko aktualisiert werden kann</details>  | <details><summary><b>Server-Update</b></summary>Es muss nur der Server aktualisiert werden</details> | <details><summary><b>App-Update</b></summary>Die Nutzer\*innen  müssen die App aktualisieren.</details> |
 
 ## Konzepte
 
@@ -98,8 +98,8 @@ manche Kriterien sind schwer kurz zu fassen/objektiv zu beschreiben
 hier ein paar Ansätze die noch zu klären sind:
 
 **Features:**
-was kann alles mit den erhoben Daten gemacht werden: 
-Kontakt-tracking, Zweitkontakttracking, Kontaktgraph, Statistiken?, 
+was kann alles mit den erhoben Daten gemacht werden:
+Kontakt-tracking, Zweitkontakttracking, Kontaktgraph, Statistiken?,
 
 **Sicherheit:**
 sind Daten geschützt vor diebstahl?, manipulation?, überschwemmen des Systems mit Falschinformationen?,
