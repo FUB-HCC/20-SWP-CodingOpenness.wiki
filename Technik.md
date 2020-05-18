@@ -1,5 +1,5 @@
 ###  IDE
-Für Androidentwicklung bietet sich (Android Studio)[https://developer.android.com/studio] als IDE an.
+Für Androidentwicklung bietet sich [Android Studio](https://developer.android.com/studio) als IDE an.
 
 ### Programmiersprache
 Die App wird vorraussichtlich für Android entwickelt. Die Sprache für Android-Apps ist zur Zeit [Kotlin](https://kotlinlang.org/docs/tutorials/getting-started.html)
