@@ -6,7 +6,8 @@ Zahlenfeld
 * Welches Geschlecht haben Sie?
 Weiblich/Männlich/Sonstige
 * Was ist Ihr höchster Schul- oder Hochschulabschluss?
- (Unterer Schulabschluss / Abitur oder gleichwertiger Abschluss/ Studium ohne Abschluss/ Bachelor-Abschluss / Master-Abschluss / Doktor-Grad)
+ (Kein Schulabschluss // Grund-/Hauptschulabschluss // Realschule (Mittlere Reife) // Gymnasium (Abitur) // Abgeschlossene Ausbildung // Bachelor-Abschluss // Master-Abschluss // Doktor-Grad)
+* In welchem Bundesland leben Sie?
 ----
 Erstmal raus:
 * Sind Sie in einem der folgenden Bereiche tätig? 
