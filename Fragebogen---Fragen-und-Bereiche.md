@@ -5,7 +5,7 @@
 Zahlenfeld
 * Welches Geschlecht haben Sie?
 Weiblich/Männlich/Sonstige
-*Was ist Ihr höchster Schul- oder Hochschulabschluss?
+* Was ist Ihr höchster Schul- oder Hochschulabschluss?
  (Unterer Schulabschluss / Abitur oder gleichwertiger Abschluss/ Studium ohne Abschluss/ Bachelor-Abschluss / Master-Abschluss / Doktor-Grad)
 ----
 Erstmal raus:
