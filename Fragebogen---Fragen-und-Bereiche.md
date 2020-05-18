@@ -21,8 +21,7 @@ Immer/Meistens/Selten/Nie / Ich besitze kein Smartphone
 
 * Haben sie schon einmal eine Tracing- oder Tracking-App verwendet?
 Ja/Nein/Weiß nicht
-* Welche Apps/Funktionalitäten nutzen sie? (Mehrfachauswahl 
-Dating-Apps/Google Maps/ Car Sharing Apps/ MyTaxi/Sonstige:
+* Geben Sie in einer der Apps Ihren Standort frei? (Dating-Apps, Google Maps, Fahrzeug-Sharing Apps) (Radio-Button) Oft / Manchmal / Selten / Nie
 * Nutzen Sie digitale Bezahlfunktionen ihres Smartphones? Mehrfachauswahl
 Paypal/MasterCard/Mit Guthaben/Sonstige:
 * Welche Transparenz-Informationen sollte die App liefern? Mehrfachauswahl
