@@ -1,5 +1,6 @@
   * [Home](./Home)
   * [Development tools](./Development-tools)
+  * [Kanban boards](./Kanban-boards)
   * Fragebogen
     * [Fragen und Bereiche](./Fragebogen%3A-Fragen-und-Bereiche)
     * [LimeSurvey & Votingo](./Fragebogen%3A-LimeSurvey-&-Votingo)
