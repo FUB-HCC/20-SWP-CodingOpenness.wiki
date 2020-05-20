@@ -1,4 +1,4 @@
-# Protokoll: Protokoll 13.05. 
+# Protokoll 13.05. 
 
 Protokollant 1:  Johannes
 Protokollant 2:  Julia
