@@ -41,10 +41,10 @@ Sollten Schwierigkeiten im Umgang mit `Kotlin` oder anderweitige Probleme auftre
 `Android`
 * [Android Developers | Get Started with Kotlin on Android](https://developer.android.com/kotlin/get-started)
 * [Codelabs | Build Your First Android App in Kotlin](https://codelabs.developers.google.com/codelabs/build-your-first-android-app-kotlin/)
-* [Udacity | Kotlin Bootcamp for Programmers](https://www.udacity.com/course/kotlin-bootcamp-for-programmers--ud9011)
 
 `Allgemein`
 * [YouTube | Derek Banas - Learn Kotlin In One Video](https://www.youtube.com/watch?v=H_oGi8uuDpA)
+* [Udacity | Kotlin Bootcamp for Programmers](https://www.udacity.com/course/kotlin-bootcamp-for-programmers--ud9011)
 
 ## Literatur
 
