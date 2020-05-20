@@ -5,11 +5,11 @@ Dieses Wiki enthält alle für das Softwareprojekt [CodingOpeness: Open Source S
 # Technische Ansätze der Corona-Tracing-App
 Es gibt mittlerweile eine Vielzahl von Ansätzen, wie eine solche Corona-App umgesetzt werden kann. Wir haben hier keinen Anspruch auf Vollständigkeit, sondern haben diese Liste nur zur eigenen Diskussion angelegt. Im Rahmen des Softwareprojekts fokussieren wir vor allem auf Vorschläge aus Deutschland. 
 
-* [[Pan-European Privacy-Preserving Proximity Tracing (PEPP-PT)]]
-* [[Decentralized Privacy-Preserving Proximity Tracing protocol (DP-3T)]]
-* [[Digital Contact Tracing Service (DCTS)]]
-
 [[Vergleich der Ansätze]]
+
+* [[Vergleich-der-Ansätze: Pan European Privacy Preserving Proximity Tracing (PEPP PT)]]
+* [[Vergleich-der-Ansätze: Decentralized Privacy-Preserving Proximity Tracing protocol (DP-3T)]]
+* [[Vergleich-der-Ansätze: Digital Contact Tracing Service (DCTS)]]
 
 Weitere dezentrale Methoden zur Wahrung der Privatsphäre:
 * TCN Coalition: https://tcn-coalition.org/ 
@@ -17,7 +17,7 @@ Weitere dezentrale Methoden zur Wahrung der Privatsphäre:
 * PACT (UW): https://covidsafe.cs.washington.edu/
 
 Weitere Aktivitäten:
-* [[Apple/Google Privacy-Preserving Contact Tracing]]
+* [[Vergleich-der-Ansätze: Apple Google Privacy Preserving Contact Tracing]]
 * TraceTogether (Singapur App): https://www.tracetogether.gov.sg/
 
 
