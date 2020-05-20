@@ -1,4 +1,4 @@
-# Protokoll: Protokoll 06.05.
+# Protokoll 06.05.
 
 Protokollant 1: Torben
 Protokollant 2: Keno
