@@ -9,6 +9,7 @@
     * [06.05.](./Protokoll%3A-06.05.)
     * [13.05.](./Protokoll%3A-13.05.)
   * [Technik](./Technik)
+    * [Offizielle Corona-Warn-App](./Kurzdokumentation-der-offiziellen-Corona-Warn-App)
   * [Vergleich der Ansätze](./Vergleich-der-Ansätze)
     * [Apple Google Privacy Preserving Contact Tracing](./Vergleich-der-Ansätze%3A-Apple-Google-Privacy-Preserving-Contact-Tracing)
     * [Decentralized Privacy Preserving Proximity Tracing protocol (DP 3T)](./Vergleich-der-Ansätze%3A-Decentralized-Privacy-Preserving-Proximity-Tracing-protocol-(DP-3T))
