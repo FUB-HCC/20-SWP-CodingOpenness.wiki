@@ -12,3 +12,14 @@ Jede App sendet an zufällgen Zeitpunkten Dummy-Testergebnissanfragen und Dummy-
 
 ### **Aufbau der App**
 Die App wird nativ für Android und iOS entwickelt. Beide OS stellen ein Exposure Notification Interface bereit, welches die Schlüssel generiert und speichert. Auf empfangene Schlüssel werden davon gespeichert, sodass die App keinen Zugriff darauf hat. Desweiteren empfängt das Framework die Keys infizierter Personen vom Server und gleicht diese mit gesammelten Keys ab. Das Ergebnis hiervon, also alle gesammelten Keys, die mit Keys von positiv getesteten Personen übereinstimmen, werden an die App übertragen, die daraus das Risiko des Users berechnet. Der Prozess der Risikoberechnung ist für den User nicht sichtbar.
+
+### Berechnung des Infektionsrisikos
+Sollte ein Kontakt eines Users positiv getestet werden wird dem User das Rsiko einer eigenen Infektion angezeigt.
+Das Risiko wird anhand von 4 Werten der Risikoklassen berechnet:
+  - Tage seit dem Kontakt
+  - Länge des Kontakts
+  - Stärke/ Schwäche des Signals
+  - Übertragungsrisiko: Der wert hierfür ist App-spezifisch und kann tagesspezifisch das Übertragungsrisiko,
+    welches von den Gesundheitsämtern berechnet wird, angeben.  
+  
+Die Wertebereiche der einzelnen Risikoklassen werden auf Werte von 0-8 gemapt und miteinander multipliziert. Das Ergebnis wird benutzt um das Gesamtrisiko einer Infektion anzugeben. 
