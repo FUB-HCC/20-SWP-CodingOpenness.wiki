@@ -22,4 +22,19 @@ Das Risiko wird anhand von 4 Werten der Risikoklassen berechnet:
   - Übertragungsrisiko: Der wert hierfür ist App-spezifisch und kann tagesspezifisch das Übertragungsrisiko,
     welches von den Gesundheitsämtern berechnet wird, angeben.  
   
-Die Wertebereiche der einzelnen Risikoklassen werden auf Werte von 0-8 gemapt und miteinander multipliziert. Das Ergebnis wird benutzt um das Gesamtrisiko einer Infektion anzugeben. 
+Die Wertebereiche der einzelnen Risikoklassen werden auf Werte von 0-8 gemapt und miteinander multipliziert. Das Ergebnis wird benutzt um das Gesamtrisiko einer Infektion anzugeben.
+
+### Verwendete Technologien
+Für die Buildprozesse des Verification Servers können Maven und/oder Docker verwendet werden. Wenn man an der Entwicklung mitarbeiten will, wird Maven empfohlen, weshalb wir hier nur darauf eingehen werden. Wer Docker verwenden möchte findet ein Beschreibung dazu [hier](https://github.com/corona-warn-app/cwa-verification-server#docker-based-build).
+
+Für den Buildprozess mit Maven benötigt man [Maven](https://maven.apache.org/) selbst und [Open JDK 11](https://openjdk.java.net/) oder eine ähnliche, mit JDK 11 kompatible VM.
+In der Konsole kann man dann im Rootverzeichnis des Projektes das folgende ausführen, um den Server lokal zu starten.
+
+```
+mvn package
+
+java -jar target/cwa-verification-server-0.0.1-SNAPSHOT.jar
+```
+Der Sourcecode selber ist in Java geschrieben und nutzt Spring Boot, mehr Informationen dazu [hier](https://spring.io/projects/spring-boot).
+
+Für den tatsächlichen Server selber werden desweiteren [Postgres](https://www.postgresql.org/) für die Datenbank und [Zenko Cloudserver](https://github.com/scality/cloudserver) für die Cloud benötigt. Diese müssen nach der Installation an das Projekt angepasst werden, weitere Informationen dazu und zum Buildprozess [hier](https://github.com/corona-warn-app/cwa-server#configure).
