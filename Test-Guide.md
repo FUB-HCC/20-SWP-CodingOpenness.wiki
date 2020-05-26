@@ -16,3 +16,17 @@ Tests sollten zur einfacheren Verständlichkeit nach dem Schema Given-When-Then 
             assertThat(result).isEqualTo(10)
         }
 
+Die selbe Code in Java:
+
+        @Test 
+        public void testAddition() {
+            // given
+            int x = 3
+            int y = 7
+
+            // when
+            int result = x+y
+
+            // then
+            assertThat(result).isEqualTo(10)
+        }
