@@ -4,3 +4,6 @@ Die hier dargestellen User-Stories sind eine Zusammenfassung/Vereinfachung der u
 ## Erste Benutzung der App
 Die erste Benutzung der App läuft wie folgt ab:
 ![](https://i.imgur.com/HZtj9D6.png)
+Anmerkung: Die App soll in Englisch und weiteren Sprachen zur Verfügung stehen. Sollte die App beim ersten Start eine nicht unterstützte Systemsprache erkennen, wird standardmäßig Englisch benutzt
+## Funktionen während der normalen Benutzung
+![](https://i.imgur.com/hd597jB.png)
