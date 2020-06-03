@@ -9,7 +9,7 @@ Anmerkung: Die App soll in Englisch und weiteren Sprachen zur Verfügung stehen.
 ![](https://i.imgur.com/hd597jB.png)
 
 ## User wird positiv getested
-![](https://i.imgur.com/HZtj9D6.png)
+![](https://i.imgur.com/2COOmOZ.png)
 
 ## weitere wichtige User-Stories
 * Der Benutzer wird benachrichtigt sobald jemand, mit dem man vor kurzem Kontakt hatte als infiziert gemeldet wird
