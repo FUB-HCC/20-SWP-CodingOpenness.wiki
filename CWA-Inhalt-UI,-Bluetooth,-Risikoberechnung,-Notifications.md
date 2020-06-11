@@ -31,6 +31,6 @@ Fragments and activities for ui. The key activities are:
 OnboardingActivity and MainActivity follows the 'single Activity multiple Fragments' pattern
 - also contains the package information with fragments for additional information, such as About, Contact, Legal, Privacy, Technical and Terms & Conditions
 ## util
-Helper functions declared as [object](https://kotlinlang.org/docs/reference/object-declarations.html), such as functions for formatting, security and smaller helper funcitons.
+Helper functions declared as [object](https://kotlinlang.org/docs/reference/object-declarations.html), such as functions for formatting, security and smaller helper functions.
 ## worker
 Background tasks, using [CoroutineWorker](https://developer.android.com/reference/kotlin/androidx/work/CoroutineWorker), mostly used to retrieve the diagnosis key.
