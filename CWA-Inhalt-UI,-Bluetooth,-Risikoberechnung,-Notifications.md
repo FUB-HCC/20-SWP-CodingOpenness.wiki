@@ -1,14 +1,36 @@
-**Alle genannten Packages beziehen sich auf packages innerhalb von de.rki.coronawarnapp**
-## UI
-- für die UI ist das gesamte package ui zuständig, allerdings sind die Hauptteile davon die packages main, onboarding, riskdetails, und information; Die zugehörigen xml-Layout Dateien liegen in der Projektstruktur deutlich weiter oben, außerhalb von de.rki.coronawarnapp in Corona-Warn-App -> res -> layout
-- im package main, insbesondere der MainActivity wird die gesamte UI gestartet
-- im package onboarding geschieht alles für die erstmalige registrierung des users, Zustimmen zu Notifications, Privacyinformationen, etc.
-- im package riskdetails liegt das Fragment, welches das Risikolevel anzeigen soll
-- im package information liegen die Fragmente für sämtliche zustzäliche Informationen, wie über das Team, Kontakt, Legales, Privacy, Technisches und die Terms&Conditions
-## Bluetooth
-- Registrierung des Bluetoothlisteners erfolgt in ui->main->MainActivity
-- am Meisten wird bluetooth durch die Klassen ConnectivityHelper (util) und FormatterSettingsHelper (util->formatter) benutzt
-## Risikoberechnung
-- Die Risikoberechnung findet im TracingViewModel (ui->viewmodel) und RiskLevelRepository (storage) statt
-## Notifications
-- für Notifications sind die zwei Klassen NotificationConstants und NotificationHelper im package notification zuständig
+The packages are structured as de.rki.coronawarnapp.*
+## exception
+ExceptionReporter is used to generically report exceptions
+## http
+HTTP communication with servers. Classes for building, sending and parsing HTTP-requests, as well as requesting tokens.
+## nearby
+Code to consume [Google Exposure Notification API](https://www.google.com/covid19/exposurenotifications/). This is where the scanning and broadcasting for other devices happens.
+## notification
+Local notifications
+## receiver
+[BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver) for com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK. This is a receiver for the Exposure Notification Exposure State Updated event in Google Exposure Notification API
+## risk
+Contains the code for the calculation of the risk level
+## service.diagnosiskey
+Retrieval of diagnosis keys from server.
+## sharing
+Code for QR code sharing. For testing purposes only.
+## storage
+For persistence. LocalData class is used to persist using [SharedPreferences](https://developer.android.com/reference/android/content/SharedPreferences).
+
+Stores tracing data, risk levels, submissions and exposure summaries
+## transaction
+Transaction management using [Google Exposure Notifications API](https://www.google.com/covid19/exposurenotifications/). Transaction abstract class offers general functionality.
+Contains the transactions for risk level calculation, as well as submission and retrieval of diagnosis keys
+## ui
+Fragments and activities for ui. The key activities are:
+- LauncherActivity - if the user is new, routes to OnboardingActivity, else MainActivity
+- OnboardingActivity - onboarding
+- MainActivity - home screen
+
+OnboardingActivity and MainActivity follows the 'single Activity multiple Fragments' pattern
+- also contains the package information with fragments for additional information, such as About, Contact, Legal, Privacy, Technical and Terms & Conditions
+## util
+Helper functions declared as [object](https://kotlinlang.org/docs/reference/object-declarations.html), such as functions for formatting, security and smaller helper funcitons.
+## worker
+Background tasks, using [CoroutineWorker](https://developer.android.com/reference/kotlin/androidx/work/CoroutineWorker), mostly used to retrieve the diagnosis key.
