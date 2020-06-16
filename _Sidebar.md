@@ -15,6 +15,7 @@
     * [User-Stories](./User-Stories-f%C3%BCr-die-offizielle-Corona-Warnapp)
     * [Bilder/ Diagramme Sammlung](./Alle-Bilder-Diagramme-der-offiziellen-CWA)
     * [CWA- Backendkommunikation](./CWA-Inhalt---Bakendkommunikation)
+    * [Erstellen eines weiteren Screens in der App](./Erstellen-eines-weiteren-Screens
   * [Vergleich der Ansätze](./Vergleich-der-Ansätze)
     * [Apple Google Privacy Preserving Contact Tracing](./Vergleich-der-Ansätze%3A-Apple-Google-Privacy-Preserving-Contact-Tracing)
     * [Decentralized Privacy Preserving Proximity Tracing protocol (DP 3T)](./Vergleich-der-Ansätze%3A-Decentralized-Privacy-Preserving-Proximity-Tracing-protocol-(DP-3T))
