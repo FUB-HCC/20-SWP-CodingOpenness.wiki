@@ -34,3 +34,5 @@ Die Unterscheidung, ob die Zeiten als low, mid oder high gelten, sind abhängig 
 Es gibt des Weiteren, keine Abstufungen beim Ergebnis: Der Risk Score ist am Ende nichts weiteres, als eine gewichtete Zeit. Liegt diese über 15 Minuten, wird der Benutzer als ein Benutzer mit erhöhtem Risiko eingestuft, er wird benachrichtigt und weitere Handlungen werden ihm nahgelegt.
 
 Diese Informationen finden sich in der offiziellen [Doku](https://github.com/corona-warn-app/cwa-documentation/blob/master/cwa-risk-assessment.md).
+
+Zusätzliche Info: Die offizielle Doku der Transmission risk level findet sich [hier](https://github.com/corona-warn-app/cwa-documentation/blob/master/transmission_risk.pdf)
