@@ -35,4 +35,4 @@ Es gibt des Weiteren, keine Abstufungen beim Ergebnis: Der Risk Score ist am End
 
 Diese Informationen finden sich in der offiziellen [Doku](https://github.com/corona-warn-app/cwa-documentation/blob/master/cwa-risk-assessment.md).
 
-Zusätzliche Info: Die offizielle Doku der Transmission risk level findet sich [hier](https://github.com/corona-warn-app/cwa-documentation/blob/master/transmission_risk.pdf)
+Weitere offiziellen Doku der "Transmission risk level" findet sich [hier](https://github.com/corona-warn-app/cwa-documentation/blob/master/transmission_risk.pdf)
