@@ -26,7 +26,7 @@
   * [Data Privacy](./Data-Privacy)
     * [Research](./Data-Privacy%3A-Research)
     * [Prototype](./Data-Privacy%3A-Prototype)
-    * [Implementation](./Data-Privacy%3A-Implementation)
+    * [Implementation](./Data-Privacy%3A-Implementierung)
     * [Ausblick](./Data-Privacy%3A-Ausblick)
   * [Website](./Link-zur-Website)
 
