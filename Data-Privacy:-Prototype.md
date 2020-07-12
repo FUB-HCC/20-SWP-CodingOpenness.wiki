@@ -8,4 +8,4 @@ So haben wir unter anderem:
 
 Dies haben wir erstmal in getrennten Prototypen eingebaut und dann in einen zusammengefasst.
 Den fertigen Prototypen findet man hier:
-[Prototyp in Figma](https://www.figma.com/file/sopIMcNqDFLYZ6sf3rVtbt/Colapsibile-%2B-Icons?node-id=0%3A1)
+[Prototyp in Figma](https://www.figma.com/proto/sopIMcNqDFLYZ6sf3rVtbt/Colapsibile-%2B-Icons?node-id=79%3A1&scaling=scale-down)
