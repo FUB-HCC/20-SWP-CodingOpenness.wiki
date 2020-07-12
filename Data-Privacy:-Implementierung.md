@@ -1,4 +1,4 @@
-## Evaluation einer Implementation in Android
+## Evaluation einer Implementierung in Android
 
 In der Android App gibt es die Datenschutzerklärung doppelt, einmal wenn man die App zum ersten mal startet ( OnboardingPrivacyFragment.kt + fragment_onboarding_privacy.xml) und einmal wenn man über das Menü zu den App-Informationen geht ( InformationPrivacyFragment.kt + fragment_information_privacy.xml).
 Beide Ansichten sind fast gleich und eher minimalistisch gehalten. Über das **XML-Layout** wird direkt das privacy **HTML-Dokument** aus den Assets importiert und dargestellt.
