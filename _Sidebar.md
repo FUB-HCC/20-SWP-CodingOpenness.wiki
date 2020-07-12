@@ -23,7 +23,7 @@
     * [Digital Contact Tracing Service (DCTS)](./Vergleich-der-Ansätze%3A-Digital-Contact-Tracing-Service-(DCTS))
     * [Pan European Privacy Preserving Proximity Tracing (PEPP PT)](./Vergleich-der-Ansätze%3A-Pan-European-Privacy-Preserving-Proximity-Tracing-(PEPP-PT))
     * [TraceTogether (Singapur App)](./Vergleich-der-Ansätze%3A-TraceTogether-(Singapur-App))
-  * [Data Privacyboards](./Data-Privacy)
+  * [Data Privacy](./Data-Privacy)
     * [Research](./Data-Privacy%3A-Research)
     * [Prototype](./Data-Privacy%3A-Prototype)
     * [Implementation](./Data-Privacy%3A-Implementation)
