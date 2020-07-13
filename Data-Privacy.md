@@ -10,7 +10,7 @@ Wir zunächst mit einer Literatur-Recherche angefangen, um herauszufinden wie Nu
 Danach haben wir einige Prototypen in Figma gebaut (siehe [[Data Privacy: Prototype]]).
 
 3. Mögliche Implmentierung
-Und abschließen kurz eine Implementierung in Android evaluiert  (siehe [[Data Privacy: Implementation]]).
+Und abschließen kurz eine Implementierung in Android evaluiert  (siehe [[Data Privacy: Implementierung]]).
 
 4. Ausblick
 Im Zuge der Gruppenarbeit haben wir unsere Erkenntnisse und unsere Vorschläge zur Verbesserung mit der Open Source Community und vor allem dem Entwicklerteam der offiziellen Corona-Warn-App geteilt (siehe [[Data Privacy: Ausblick]]).
