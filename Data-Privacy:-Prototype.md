@@ -5,7 +5,7 @@ Hierzu haben wir zuerst das Design der Corona Warn App in das Prototypingtool Fi
 Nun haben wir auf einer abstakten Ebene die beiden größten Probleme, die uns bei der Analyse aufgefallen sind verbessert:
 
 * Die Übersichtlichkeit wurde erreicht, indem man die Bereiche auf und zu klappen kann
-* Icons an verschiedenen Stellen einzubauen, hat geholfen um die Aufmerksamkeit des Nutzers dorthin zu lenken und eine Abgrenzung zu Schaffen.
+* Icons an verschiedenen Stellen einzubauen, hat geholfen um die Aufmerksamkeit des Nutzers dorthin zu lenken und eine Abgrenzung zu schaffen.
 
 Diese Veränderungen haben wir erstmal in getrennten Prototypen eingebaut und dann in einen zusammengefasst.
 Diesen findet man hier:
